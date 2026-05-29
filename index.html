@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yutong Liu</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --navy:#0a2540;
+  --blue:#1560bd;
+  --midblue:#2e86de;
+  --skyblue:#5ba4f5;
+  --iceblue:#d6e8ff;
+  --paleblue:#eef5ff;
+  --white:#ffffff;
+  --offwhite:#f6f9ff;
+  --text:#0a2540;
+  --muted:#4a6080;
+  --border:#c2d6ef;
+}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--offwhite);color:var(--text);overflow-x:hidden}
+
+/* ── NAV ── */
+nav{background:var(--navy);height:62px;display:flex;align-items:center;justify-content:space-between;padding:0 52px;position:sticky;top:0;z-index:100;box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.nav-name{font-family:'Libre Baskerville',serif;color:#fff;font-size:17px;letter-spacing:.3px;text-decoration:none}
+.nav-links{display:flex;gap:30px}
+.nav-links a{color:rgba(255,255,255,.7);text-decoration:none;font-size:12.5px;font-weight:500;letter-spacing:.9px;text-transform:uppercase;transition:color .2s;padding-bottom:2px;border-bottom:1.5px solid transparent}
+.nav-links a:hover{color:#fff;border-bottom-color:var(--skyblue)}
+
+/* ── HERO ── */
+.hero{background:var(--navy);min-height:560px;display:flex;align-items:center;padding:64px 52px 0;position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.hero-circle1{position:absolute;right:-80px;top:-80px;width:460px;height:460px;border-radius:50%;border:1px solid rgba(91,164,245,.1)}
+.hero-circle2{position:absolute;right:60px;top:60px;width:280px;height:280px;border-radius:50%;border:1px solid rgba(91,164,245,.07)}
+.hero-grid{position:absolute;inset:0;background-image:radial-gradient(rgba(91,164,245,.06) 1px,transparent 1px);background-size:32px 32px;opacity:.6}
+.hero-photo-wrap{position:absolute;right:52px;bottom:0;width:300px;height:400px;display:flex;align-items:flex-end;justify-content:center}
+.hero-photo{width:272px;height:380px;object-fit:cover;object-position:top center;border-radius:14px 14px 0 0;display:block}
+.hero-text{position:relative;z-index:1;max-width:560px}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(46,134,222,.25);border:1px solid rgba(91,164,245,.3);color:var(--skyblue);font-size:11.5px;font-weight:500;letter-spacing:1.6px;text-transform:uppercase;padding:5px 14px;border-radius:20px;margin-bottom:20px}
+.hero h1{font-family:'Libre Baskerville',serif;font-size:56px;line-height:1.08;color:#fff;margin-bottom:18px}
+.hero h1 em{color:var(--skyblue);font-style:normal}
+.hero-sub{font-size:15.5px;color:rgba(255,255,255,.63);line-height:1.9;margin-bottom:36px;max-width:480px;font-weight:300}
+.hero-sub .hl{color:#fff;font-weight:600;font-style:italic;font-family:'Libre Baskerville',serif;font-size:17px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn-primary{background:var(--midblue);color:#fff;padding:13px 30px;border-radius:5px;text-decoration:none;font-weight:600;font-size:14px;transition:all .2s;letter-spacing:.2px}
+.btn-primary:hover{background:#4998ea;transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:rgba(255,255,255,.78);border:1.5px solid rgba(255,255,255,.28);padding:11px 28px;border-radius:5px;text-decoration:none;font-weight:500;font-size:14px;transition:all .2s}
+.btn-ghost:hover{border-color:rgba(255,255,255,.7);color:#fff}
+
+
+
+/* ── SHARED SECTION STYLES ── */
+section{padding:72px 52px}
+.sec-label{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.sec-label::before{content:'';width:28px;height:2.5px;background:var(--midblue);border-radius:2px;flex-shrink:0}
+.sec-label span{font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--midblue)}
+.sec-title{font-family:'Libre Baskerville',serif;font-size:34px;color:var(--navy);margin-bottom:40px;line-height:1.2}
+
+/* ── RESEARCH ── */
+.research-section{background:var(--offwhite)}
+.research-layout{display:grid;grid-template-columns:1fr 2.3fr;gap:56px;align-items:start}
+.research-intro p{font-size:15px;color:var(--muted);line-height:1.95;margin-bottom:28px;font-weight:300}
+.all-link{display:inline-flex;align-items:center;gap:8px;color:var(--blue);font-weight:600;font-size:14px;text-decoration:none}
+.all-link .arr{transition:transform .2s;display:inline-block}
+.all-link:hover .arr{transform:translateX(5px)}
+.research-cards{display:flex;flex-direction:column;gap:14px}
+.rcard{background:var(--iceblue);border-radius:10px;padding:22px 24px;cursor:pointer;transition:all .25s;border:1.5px solid transparent}
+.rcard:hover{background:#c5daf8;border-color:var(--midblue);transform:translateX(5px)}
+.rcard.open{background:#c5daf8;border-color:var(--midblue)}
+.rcard-bar{width:26px;height:2px;background:var(--midblue);border-radius:1px;margin-bottom:12px}
+.rcard h3{font-size:14px;font-weight:600;color:var(--navy);line-height:1.6}
+.rcard-body{display:none;font-size:13px;color:var(--muted);line-height:1.8;margin-top:10px}
+.rcard.open .rcard-body{display:block}
+.rcard-hint{font-size:11px;color:var(--skyblue);margin-top:8px;font-weight:500;opacity:.8}
+.rcard.open .rcard-hint{display:none}
+
+/* ── LITERARY ── */
+.literary-section{background:var(--white)}
+.lit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.lit-card{background:var(--paleblue);border:1px solid var(--border);border-radius:14px;padding:30px 24px;cursor:pointer;transition:all .25s;position:relative;overflow:hidden}
+.lit-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--midblue),var(--skyblue));transform:scaleX(0);transition:transform .3s;transform-origin:left}
+.lit-card:hover::after{transform:scaleX(1)}
+.lit-card:hover{border-color:var(--midblue);transform:translateY(-4px);box-shadow:0 8px 28px rgba(26,96,189,.12)}
+.lit-icon{font-size:30px;margin-bottom:16px;display:block}
+.lit-card h3{font-family:'Libre Baskerville',serif;font-size:16px;font-weight:700;color:var(--navy);margin-bottom:10px;line-height:1.35}
+.lit-card p{font-size:13.5px;color:var(--muted);line-height:1.8;font-weight:300}
+.lit-card em{font-style:italic;color:var(--blue)}
+.lit-status{display:inline-block;background:var(--iceblue);color:var(--blue);font-size:11px;font-weight:600;padding:4px 12px;border-radius:12px;margin-top:14px;letter-spacing:.5px}
+
+/* ── INTERESTS ── */
+.interests-section{background:var(--offwhite)}
+.int-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.int-card{background:var(--white);border:1px solid var(--border);border-radius:12px;padding:26px 20px;text-align:center;transition:all .25s}
+.int-card:hover{border-color:var(--skyblue);box-shadow:0 6px 20px rgba(26,96,189,.1);transform:translateY(-3px)}
+.int-icon{font-size:28px;margin-bottom:12px;display:block}
+.int-card h3{font-size:14px;font-weight:600;color:var(--navy);margin-bottom:7px}
+.int-card p{font-size:12.5px;color:var(--muted);line-height:1.7}
+
+/* ── CONTACT ── */
+.contact-section{background:var(--navy);padding:72px 52px}
+.contact-inner{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.contact-section .sec-label::before{background:var(--skyblue)}
+.contact-section .sec-label span{color:var(--skyblue)}
+.contact-section .sec-title{color:#fff;margin-bottom:16px}
+.contact-section .sec-title{margin-bottom:16px}
+.contact-desc{font-size:15px;color:rgba(255,255,255,.58);line-height:1.9;margin-bottom:30px;font-weight:300}
+.contact-chips{display:flex;flex-direction:column;gap:11px}
+.chip{display:flex;align-items:center;gap:13px;background:rgba(255,255,255,.06);border-radius:8px;padding:13px 18px;border-left:3px solid var(--skyblue);transition:background .2s}
+.chip:hover{background:rgba(255,255,255,.1)}
+.chip-icon{font-size:15px;flex-shrink:0}
+.chip a{color:rgba(255,255,255,.72);text-decoration:none;font-size:13.5px}
+.chip a:hover{color:#fff;text-decoration:underline}
+.chip span{color:rgba(255,255,255,.72);font-size:13.5px}
+.cta-stack{display:flex;flex-direction:column;gap:14px}
+.cta-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 32px;border-radius:7px;font-weight:600;font-size:14.5px;text-decoration:none;transition:all .2s;letter-spacing:.2px;width:100%;text-align:center}
+.cta-filled{background:var(--midblue);color:#fff}
+.cta-filled:hover{background:#4998ea;transform:translateY(-1px)}
+.cta-outline{border:1.5px solid rgba(255,255,255,.28);color:rgba(255,255,255,.78)}
+.cta-outline:hover{border-color:rgba(255,255,255,.7);color:#fff}
+
+/* ── FOOTER ── */
+footer{background:#061a30;color:rgba(255,255,255,.35);padding:26px 52px;display:flex;justify-content:space-between;font-size:12px;letter-spacing:.3px}
+footer a{color:rgba(255,255,255,.4);text-decoration:none}
+footer a:hover{color:rgba(255,255,255,.7)}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-name">Yutong Liu</a>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#writing">Writing</a>
+    <a href="#interests">Interests</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero" id="about">
+  <div class="hero-bg">
+    <div class="hero-grid"></div>
+    <div class="hero-circle1"></div>
+    <div class="hero-circle2"></div>
+  </div>
+  <div class="hero-photo-wrap">
+    <img class="hero-photo" src="photo.jpg" alt="Yutong Liu" />
+  </div>
+  <div class="hero-text">
+    <div class="hero-tag">✦ Peking University · Economics</div>
+    <h1>Yutong<br><em>Liu</em></h1>
+    <p class="hero-sub"><span class="hl">Regressing</span> what moves me. <span class="hl">Writing</span> what stays.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary">Contact me</a>
+      <a href="#research" class="btn-ghost">View research</a>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- RESEARCH -->
+<section class="research-section" id="research">
+  <div class="research-layout">
+    <div class="research-intro">
+      <div class="sec-label"><span>Latest Research</span></div>
+      <h2 class="sec-title">What I'm<br>working on</h2>
+      <p>I study how people make decisions under uncertainty — gig workers responding to incentives, elderly adults navigating digital life, and consumers weighing health choices. My work combines high-frequency platform data, causal inference, and qualitative methods.</p>
+      <a href="#" class="all-link">All projects <span class="arr">→</span></a>
+    </div>
+    <div class="research-cards">
+
+      <div class="rcard" onclick="this.classList.toggle('open')">
+        <div class="rcard-bar"></div>
+        <h3>Gig Worker Labor Supply: Extreme Weather &amp; Platform Pricing Incentives</h3>
+        <div class="rcard-body">Supervised by Prof. Zhang Dandan. Using minute-level weather alerts, real-time order flows, and rider-level characteristics from a leading instant-delivery platform, this project examines how extreme weather (rainstorms, heatwaves) and dynamic surge pricing jointly affect rider labor supply. Employs regression discontinuity designs; provides a data-driven framework for optimizing dynamic pricing during capacity-constrained periods. Manuscript in preparation.</div>
+        <div class="rcard-hint">Click to expand ↓</div>
+      </div>
+
+      <div class="rcard" onclick="this.classList.toggle('open')">
+        <div class="rcard-bar"></div>
+        <h3>Behavioral Economics of Preventive Health Consumption</h3>
+        <div class="rcard-body">A mixed-methods study examining whether preventive health consumption (supplements, check-ups, wellness products) reflects rational investment or anxiety-driven behavior. Combines quantitative survey analysis with qualitative interviews to identify the behavioral mechanisms at play. Manuscript completed; submitted to university competition; preparing for journal submission.</div>
+        <div class="rcard-hint">Click to expand ↓</div>
+      </div>
+
+      <div class="rcard" onclick="this.classList.toggle('open')">
+        <div class="rcard-bar"></div>
+        <h3>Digital Aging &amp; Well-being Among Retired University Faculty</h3>
+        <div class="rcard-body">A mixed-methods study on digital adoption preferences and perceived well-being among retired PKU faculty. Designed survey instruments and semi-structured interviews based on aging and social support frameworks. Identified determinants of technology adoption and their relationship to life satisfaction. Manuscript completed.</div>
+        <div class="rcard-hint">Click to expand ↓</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- LITERARY -->
+<section class="literary-section" id="writing">
+  <div class="sec-label"><span>Literary Explorations</span></div>
+  <h2 class="sec-title">Writing &amp; Reading</h2>
+  <div class="lit-grid">
+
+    <div class="lit-card">
+      <span class="lit-icon">✍️</span>
+      <h3>Personal &amp; Not-So-Academic Writing</h3>
+      <p>Essays, field notes, and reflections that don't fit neatly into a research paper. Observations from rural Xinjiang, the economics of everyday life, and the spaces between data and human experience.</p>
+      <div class="lit-status">Coming soon</div>
+    </div>
+
+    <div class="lit-card">
+      <span class="lit-icon">🇪🇸</span>
+      <h3>Creación Literaria de España</h3>
+      <p>Reading and writing in Spanish — exploring contemporary Spanish literature, from <em>la Generación del 27</em> to current voices. Part of PKU's Distinguished Foreign Language Talents Program.</p>
+      <div class="lit-status">In progress</div>
+    </div>
+
+    <div class="lit-card">
+      <span class="lit-icon">📚</span>
+      <h3>Books in Progress</h3>
+      <p>A running log of what I'm reading — behavioral economics, sociology, Chinese contemporary fiction, and the occasional cookbook. Notes, annotations, and the odd half-formed argument.</p>
+      <div class="lit-status">Updated occasionally</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- INTERESTS -->
+<section class="interests-section" id="interests">
+  <div class="sec-label"><span>Beyond Research</span></div>
+  <h2 class="sec-title">Interests</h2>
+  <div class="int-grid">
+
+    <div class="int-card">
+      <span class="int-icon">🎮</span>
+      <h3>Puzzle Games</h3>
+      <p>A soft spot for games that reward careful observation over reflexes — logic puzzles, escape rooms, narrative mysteries.</p>
+    </div>
+
+    <div class="int-card">
+      <span class="int-icon">🎵</span>
+      <h3>Guzheng</h3>
+      <p>Grade 10 certified. Playing since childhood — music as slow thinking and a counterweight to spreadsheets.</p>
+    </div>
+
+    <div class="int-card">
+      <span class="int-icon">✈️</span>
+      <h3>Travel</h3>
+      <p>Most recently: two weeks of fieldwork in one of Xinjiang's most remote regions. Always looking for the version of a place that doesn't appear in photos.</p>
+    </div>
+
+    <div class="int-card">
+      <span class="int-icon">🗣️</span>
+      <h3>Debate</h3>
+      <p>Team captain, Guanghua Debate Society. Led the team to 3rd place at "PKU Blade." Competitive debate taught me that most arguments are about hidden assumptions.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="contact-inner">
+    <div>
+      <div class="sec-label"><span>Contact</span></div>
+      <h2 class="sec-title">Get in touch</h2>
+      <p class="contact-desc">I'm always open to conversations about research collaborations, writing, or anything in between. Reach out in English, Chinese, or Spanish.</p>
+      <div class="contact-chips">
+        <div class="chip">
+          <span class="chip-icon">✉️</span>
+          <a href="mailto:ytliu2025@nsd.pku.edu.cn">ytliu2025@nsd.pku.edu.cn</a>
+        </div>
+        <div class="chip">
+          <span class="chip-icon">✉️</span>
+          <a href="mailto:Tongetherwithu@gmail.com">Tongetherwithu@gmail.com</a>
+        </div>
+        <div class="chip">
+          <span class="chip-icon">📞</span>
+          <span>+86 15549506911</span>
+        </div>
+        <div class="chip">
+          <span class="chip-icon">📍</span>
+          <span>National School of Development, Peking University, Beijing</span>
+        </div>
+      </div>
+    </div>
+    <div class="cta-stack">
+      <a href="mailto:ytliu2025@nsd.pku.edu.cn" class="cta-btn cta-filled">✉ Send an email</a>
+      <a href="CV_YutongLiu.pdf" class="cta-btn cta-outline" target="_blank">📄 Download CV</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>© 2026 Yutong Liu · Peking University</div>
+  <div><a href="mailto:ytliu2025@nsd.pku.edu.cn">ytliu2025@nsd.pku.edu.cn</a></div>
+</footer>
+
+</body>
+</html>
