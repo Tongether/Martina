@@ -3,302 +3,2439 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Yutong Liu</title>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
+<title>Yutong Liu — Economics, Writing &amp; LatAm</title>
+<meta name="description" content="Yutong Liu — Economics undergraduate at Peking University (NSD), dual degree in Spanish. Researching labor, gender, and behavior; writing essays and building tools.">
+<meta property="og:title" content="Yutong Liu">
+<meta property="og:description" content="Regressing what moves me. Writing what stays.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a2540'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='26' fill='%235ba4f5'%3EYL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Noto+Serif+SC:wght@400;600&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300;1,9..40,400&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{
-  --navy:#0a2540;
-  --blue:#1560bd;
-  --midblue:#2e86de;
-  --skyblue:#5ba4f5;
-  --iceblue:#d6e8ff;
-  --paleblue:#eef5ff;
-  --white:#ffffff;
-  --offwhite:#f6f9ff;
-  --text:#0a2540;
-  --muted:#4a6080;
-  --border:#c2d6ef;
-}
-html{scroll-behavior:smooth}
-body{font-family:'DM Sans',sans-serif;background:var(--offwhite);color:var(--text);overflow-x:hidden}
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
-/* ── NAV ── */
-nav{background:var(--navy);height:62px;display:flex;align-items:center;justify-content:space-between;padding:0 52px;position:sticky;top:0;z-index:100;box-shadow:0 1px 0 rgba(255,255,255,.06)}
-.nav-name{font-family:'Libre Baskerville',serif;color:#fff;font-size:17px;letter-spacing:.3px;text-decoration:none}
-.nav-links{display:flex;gap:30px}
-.nav-links a{color:rgba(255,255,255,.7);text-decoration:none;font-size:12.5px;font-weight:500;letter-spacing:.9px;text-transform:uppercase;transition:color .2s;padding-bottom:2px;border-bottom:1.5px solid transparent}
-.nav-links a:hover{color:#fff;border-bottom-color:var(--skyblue)}
+  :root {
+    --navy: #0a2540;
+    --navy-deep: #061a30;
+    --blue: #1560bd;
+    --midblue: #2e86de;
+    --skyblue: #5ba4f5;
+    --iceblue: #dcebff;
+    --paleblue: #eef5ff;
+    --white: #ffffff;
+    --offwhite: #f6f9ff;
+    --warm-bg: #f6f2eb;
+    --warm-card: #fffdf9;
+    --warm-accent: #b85d38;
+    --warm-soft: #efe3d7;
+    --warm-border: #e5d8c8;
+    --text: #0a2540;
+    --muted: #4a6080;
+    --muted-warm: #5f5348;
+    --border: #c8daf0;
+    --radius: 12px;
+    --container: 1120px;
+    --nav-h: 64px;
+  }
 
-/* ── HERO ── */
-.hero{background:var(--navy);min-height:560px;display:flex;align-items:center;padding:64px 52px 0;position:relative;overflow:hidden}
-.hero-bg{position:absolute;inset:0;pointer-events:none;overflow:hidden}
-.hero-circle1{position:absolute;right:-80px;top:-80px;width:460px;height:460px;border-radius:50%;border:1px solid rgba(91,164,245,.1)}
-.hero-circle2{position:absolute;right:60px;top:60px;width:280px;height:280px;border-radius:50%;border:1px solid rgba(91,164,245,.07)}
-.hero-grid{position:absolute;inset:0;background-image:radial-gradient(rgba(91,164,245,.06) 1px,transparent 1px);background-size:32px 32px;opacity:.6}
-.hero-photo-wrap{position:absolute;right:52px;bottom:0;width:300px;height:400px;display:flex;align-items:flex-end;justify-content:center}
-.hero-photo{width:272px;height:380px;object-fit:cover;object-position:top center;border-radius:14px 14px 0 0;display:block}
-.hero-text{position:relative;z-index:1;max-width:560px}
-.hero-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(46,134,222,.25);border:1px solid rgba(91,164,245,.3);color:var(--skyblue);font-size:11.5px;font-weight:500;letter-spacing:1.6px;text-transform:uppercase;padding:5px 14px;border-radius:20px;margin-bottom:20px}
-.hero h1{font-family:'Libre Baskerville',serif;font-size:56px;line-height:1.08;color:#fff;margin-bottom:18px}
-.hero h1 em{color:var(--skyblue);font-style:normal}
-.hero-sub{font-size:15.5px;color:rgba(255,255,255,.63);line-height:1.9;margin-bottom:36px;max-width:480px;font-weight:300}
-.hero-sub .hl{color:#fff;font-weight:600;font-style:italic;font-family:'Libre Baskerville',serif;font-size:17px}
-.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
-.btn-primary{background:var(--midblue);color:#fff;padding:13px 30px;border-radius:5px;text-decoration:none;font-weight:600;font-size:14px;transition:all .2s;letter-spacing:.2px}
-.btn-primary:hover{background:#4998ea;transform:translateY(-1px)}
-.btn-ghost{background:transparent;color:rgba(255,255,255,.78);border:1.5px solid rgba(255,255,255,.28);padding:11px 28px;border-radius:5px;text-decoration:none;font-weight:500;font-size:14px;transition:all .2s}
-.btn-ghost:hover{border-color:rgba(255,255,255,.7);color:#fff}
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'DM Sans', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+    background: var(--offwhite);
+    color: var(--text);
+    line-height: 1.65;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+  body.modal-open { overflow: hidden; }
 
+  a { color: inherit; }
+  button { font-family: inherit; }
+  img { display: block; max-width: 100%; }
 
+  :focus-visible {
+    outline: 2px solid var(--midblue);
+    outline-offset: 3px;
+  }
 
-/* ── SHARED SECTION STYLES ── */
-section{padding:72px 52px}
-.sec-label{display:flex;align-items:center;gap:10px;margin-bottom:8px}
-.sec-label::before{content:'';width:28px;height:2.5px;background:var(--midblue);border-radius:2px;flex-shrink:0}
-.sec-label span{font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--midblue)}
-.sec-title{font-family:'Libre Baskerville',serif;font-size:34px;color:var(--navy);margin-bottom:40px;line-height:1.2}
+  .wrap {
+    max-width: var(--container);
+    margin: 0 auto;
+    width: 100%;
+  }
 
-/* ── RESEARCH ── */
-.research-section{background:var(--offwhite)}
-.research-layout{display:grid;grid-template-columns:1fr 2.3fr;gap:56px;align-items:start}
-.research-intro p{font-size:15px;color:var(--muted);line-height:1.95;margin-bottom:28px;font-weight:300}
-.all-link{display:inline-flex;align-items:center;gap:8px;color:var(--blue);font-weight:600;font-size:14px;text-decoration:none}
-.all-link .arr{transition:transform .2s;display:inline-block}
-.all-link:hover .arr{transform:translateX(5px)}
-.research-cards{display:flex;flex-direction:column;gap:14px}
-.rcard{background:var(--iceblue);border-radius:10px;padding:22px 24px;cursor:pointer;transition:all .25s;border:1.5px solid transparent}
-.rcard:hover{background:#c5daf8;border-color:var(--midblue);transform:translateX(5px)}
-.rcard.open{background:#c5daf8;border-color:var(--midblue)}
-.rcard-bar{width:26px;height:2px;background:var(--midblue);border-radius:1px;margin-bottom:12px}
-.rcard h3{font-size:14px;font-weight:600;color:var(--navy);line-height:1.6}
-.rcard-body{display:none;font-size:13px;color:var(--muted);line-height:1.8;margin-top:10px}
-.rcard.open .rcard-body{display:block}
-.rcard-hint{font-size:11px;color:var(--skyblue);margin-top:8px;font-weight:500;opacity:.8}
-.rcard.open .rcard-hint{display:none}
+  section[id], .hero[id] {
+    scroll-margin-top: calc(var(--nav-h) + 12px);
+  }
 
-/* ── LITERARY ── */
-.literary-section{background:var(--white)}
-.lit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.lit-card{background:var(--paleblue);border:1px solid var(--border);border-radius:14px;padding:30px 24px;cursor:pointer;transition:all .25s;position:relative;overflow:hidden}
-.lit-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--midblue),var(--skyblue));transform:scaleX(0);transition:transform .3s;transform-origin:left}
-.lit-card:hover::after{transform:scaleX(1)}
-.lit-card:hover{border-color:var(--midblue);transform:translateY(-4px);box-shadow:0 8px 28px rgba(26,96,189,.12)}
-.lit-icon{font-size:30px;margin-bottom:16px;display:block}
-.lit-card h3{font-family:'Libre Baskerville',serif;font-size:16px;font-weight:700;color:var(--navy);margin-bottom:10px;line-height:1.35}
-.lit-card p{font-size:13.5px;color:var(--muted);line-height:1.8;font-weight:300}
-.lit-card em{font-style:italic;color:var(--blue)}
-.lit-status{display:inline-block;background:var(--iceblue);color:var(--blue);font-size:11px;font-weight:600;padding:4px 12px;border-radius:12px;margin-top:14px;letter-spacing:.5px}
+  /* ── NAV ── */
+  nav {
+    background: rgba(10, 37, 64, 0.94);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    height: var(--nav-h);
+    display: flex;
+    align-items: center;
+    padding: 0 36px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .nav-inner {
+    max-width: var(--container);
+    margin: 0 auto;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+  .nav-name {
+    font-family: 'Libre Baskerville', Georgia, serif;
+    color: #fff;
+    font-size: 17px;
+    letter-spacing: 0.2px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+  .nav-links a {
+    color: rgba(255, 255, 255, 0.72);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.85px;
+    text-transform: uppercase;
+    transition: color 0.2s, border-color 0.2s;
+    padding: 4px 0;
+    border-bottom: 1.5px solid transparent;
+    white-space: nowrap;
+  }
+  .nav-links a:hover,
+  .nav-links a.active {
+    color: #fff;
+    border-bottom-color: var(--skyblue);
+  }
+  .nav-toggle {
+    display: none;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: #fff;
+    border-radius: 6px;
+    width: 38px;
+    height: 38px;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
 
-/* ── INTERESTS ── */
-.interests-section{background:var(--offwhite)}
-.int-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.int-card{background:var(--white);border:1px solid var(--border);border-radius:12px;padding:26px 20px;text-align:center;transition:all .25s}
-.int-card:hover{border-color:var(--skyblue);box-shadow:0 6px 20px rgba(26,96,189,.1);transform:translateY(-3px)}
-.int-icon{font-size:28px;margin-bottom:12px;display:block}
-.int-card h3{font-size:14px;font-weight:600;color:var(--navy);margin-bottom:7px}
-.int-card p{font-size:12.5px;color:var(--muted);line-height:1.7}
+  /* ── HERO ── */
+  .hero {
+    background: var(--navy);
+    padding: 68px 36px 72px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+  }
+  .hero-grid {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(91, 164, 245, 0.11) 1px, transparent 1px);
+    background-size: 30px 30px;
+    opacity: 0.55;
+  }
+  .hero-circle1 {
+    position: absolute;
+    right: -110px;
+    top: -110px;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    border: 1px solid rgba(91, 164, 245, 0.12);
+  }
+  .hero-circle2 {
+    position: absolute;
+    right: 60px;
+    top: 60px;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 1px solid rgba(91, 164, 245, 0.08);
+  }
+  .hero-inner {
+    position: relative;
+    z-index: 1;
+    max-width: var(--container);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(260px, 340px);
+    gap: 56px;
+    align-items: center;
+  }
+  .hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(46, 134, 222, 0.22);
+    border: 1px solid rgba(91, 164, 245, 0.34);
+    color: var(--skyblue);
+    font-size: 11.5px;
+    font-weight: 500;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    padding: 5px 14px;
+    border-radius: 999px;
+    margin-bottom: 22px;
+  }
+  .hero h1 {
+    font-family: 'Libre Baskerville', Georgia, serif;
+    font-size: clamp(44px, 6vw, 62px);
+    line-height: 1.07;
+    color: #fff;
+    margin-bottom: 20px;
+    letter-spacing: -0.5px;
+  }
+  .hero h1 em {
+    color: var(--skyblue);
+    font-style: normal;
+  }
+  .hero-motto {
+    font-family: 'Libre Baskerville', Georgia, serif;
+    font-size: clamp(18px, 2.2vw, 22px);
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.92);
+    margin-bottom: 14px;
+    max-width: 560px;
+  }
+  .hero-motto span {
+    font-style: italic;
+    color: var(--skyblue);
+  }
+  .hero-status {
+    font-size: 15.5px;
+    color: rgba(255, 255, 255, 0.68);
+    line-height: 1.85;
+    margin-bottom: 34px;
+    max-width: 530px;
+    font-weight: 300;
+  }
+  .hero-btns {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .btn-primary {
+    background: var(--midblue);
+    color: #fff;
+    padding: 13px 26px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: background 0.2s, transform 0.2s;
+    letter-spacing: 0.2px;
+  }
+  .btn-primary:hover {
+    background: #4998ea;
+    transform: translateY(-1px);
+  }
+  .btn-ghost {
+    background: transparent;
+    color: rgba(255, 255, 255, 0.84);
+    border: 1.5px solid rgba(255, 255, 255, 0.28);
+    padding: 11px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+    transition: border-color 0.2s, color 0.2s;
+  }
+  .btn-ghost:hover {
+    border-color: rgba(255, 255, 255, 0.72);
+    color: #fff;
+  }
+  .hero-text-link {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 13.5px;
+    text-decoration: none;
+    padding: 8px 6px;
+    transition: color 0.2s;
+  }
+  .hero-text-link:hover {
+    color: #fff;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .hero-photo-wrap {
+    position: relative;
+    justify-self: end;
+    width: 100%;
+    max-width: 310px;
+  }
+  .hero-photo-frame {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    aspect-ratio: 3 / 4;
+    border: 1px solid rgba(91, 164, 245, 0.28);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.36);
+    background: #103258;
+  }
+  .hero-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 15%;
+  }
+  .hero-photo-caption {
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.5);
+    letter-spacing: 0.3px;
+  }
+  .hero-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #6ee7b7;
+    margin-right: 7px;
+    vertical-align: middle;
+  }
 
-/* ── CONTACT ── */
-.contact-section{background:var(--navy);padding:72px 52px}
-.contact-inner{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
-.contact-section .sec-label::before{background:var(--skyblue)}
-.contact-section .sec-label span{color:var(--skyblue)}
-.contact-section .sec-title{color:#fff;margin-bottom:16px}
-.contact-section .sec-title{margin-bottom:16px}
-.contact-desc{font-size:15px;color:rgba(255,255,255,.58);line-height:1.9;margin-bottom:30px;font-weight:300}
-.contact-chips{display:flex;flex-direction:column;gap:11px}
-.chip{display:flex;align-items:center;gap:13px;background:rgba(255,255,255,.06);border-radius:8px;padding:13px 18px;border-left:3px solid var(--skyblue);transition:background .2s}
-.chip:hover{background:rgba(255,255,255,.1)}
-.chip-icon{font-size:15px;flex-shrink:0}
-.chip a{color:rgba(255,255,255,.72);text-decoration:none;font-size:13.5px}
-.chip a:hover{color:#fff;text-decoration:underline}
-.chip span{color:rgba(255,255,255,.72);font-size:13.5px}
-.cta-stack{display:flex;flex-direction:column;gap:14px}
-.cta-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 32px;border-radius:7px;font-weight:600;font-size:14.5px;text-decoration:none;transition:all .2s;letter-spacing:.2px;width:100%;text-align:center}
-.cta-filled{background:var(--midblue);color:#fff}
-.cta-filled:hover{background:#4998ea;transform:translateY(-1px)}
-.cta-outline{border:1.5px solid rgba(255,255,255,.28);color:rgba(255,255,255,.78)}
-.cta-outline:hover{border-color:rgba(255,255,255,.7);color:#fff}
+  /* ── SHARED SECTION STYLES ── */
+  section {
+    padding: 78px 36px;
+  }
+  .sec-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .sec-label::before {
+    content: '';
+    width: 28px;
+    height: 2.5px;
+    background: var(--midblue);
+    border-radius: 2px;
+    flex-shrink: 0;
+  }
+  .sec-label span {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--midblue);
+  }
+  .sec-title {
+    font-family: 'Libre Baskerville', Georgia, serif;
+    font-size: clamp(28px, 3.6vw, 35px);
+    color: var(--navy);
+    margin-bottom: 14px;
+    line-height: 1.24;
+  }
+  .sec-lead {
+    font-size: 15px;
+    color: var(--muted);
+    max-width: 620px;
+    line-height: 1.85;
+    font-weight: 300;
+    margin-bottom: 38px;
+  }
+  .zh-note {
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--muted);
+    letter-spacing: 0.2px;
+  }
 
-/* ── FOOTER ── */
-footer{background:#061a30;color:rgba(255,255,255,.35);padding:26px 52px;display:flex;justify-content:space-between;font-size:12px;letter-spacing:.3px}
-footer a{color:rgba(255,255,255,.4);text-decoration:none}
-footer a:hover{color:rgba(255,255,255,.7)}
+  /* Story figure styling (click to view lightbox) */
+  .story-fig {
+    margin: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #e9eff8;
+    border: 1px solid var(--border);
+    cursor: zoom-in;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  .story-fig:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(10, 37, 64, 0.12);
+  }
+  .story-fig img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.45s ease;
+  }
+  .story-fig:hover img {
+    transform: scale(1.025);
+  }
+  .story-cap {
+    padding: 9px 13px;
+    font-size: 11.8px;
+    color: var(--muted);
+    background: var(--white);
+    border-top: 1px solid #e6eef9;
+    line-height: 1.45;
+  }
+  .story-fig.is-warm {
+    border-color: var(--warm-border);
+    background: #efe6dc;
+  }
+  .story-fig.is-warm .story-cap {
+    background: var(--warm-card);
+    color: var(--muted-warm);
+    border-top-color: var(--warm-border);
+  }
+
+  /* ── NOW ── */
+  .now-section {
+    background: var(--white);
+    border-bottom: 1px solid #e6eef9;
+  }
+  .now-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.85fr;
+    gap: 50px;
+    align-items: start;
+  }
+  .now-meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--blue);
+    background: var(--paleblue);
+    border: 1px solid var(--border);
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-top: 6px;
+  }
+  .now-desc {
+    font-size: 14.5px;
+    color: var(--muted);
+    line-height: 1.8;
+    font-weight: 300;
+    margin: 14px 0 22px;
+  }
+  .now-photo-wrap .story-fig-img {
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+  }
+  .now-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    align-self: stretch;
+    align-content: start;
+  }
+  .now-item {
+    background: var(--offwhite);
+    border: 1px solid #dce8f7;
+    border-radius: var(--radius);
+    padding: 22px 22px 20px;
+  }
+  .now-item h3 {
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 7px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .now-item h3::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--midblue);
+    flex-shrink: 0;
+  }
+  .now-item p {
+    font-size: 13.5px;
+    color: var(--muted);
+    line-height: 1.75;
+    font-weight: 300;
+  }
+  .now-footnote {
+    grid-column: 1 / -1;
+    font-size: 12.5px;
+    color: #6b7f99;
+    padding-top: 4px;
+  }
+
+  /* ── RESEARCH ── */
+  .research-section {
+    background: var(--offwhite);
+  }
+  .research-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.85fr;
+    gap: 50px;
+    align-items: start;
+  }
+  .research-intro p {
+    font-size: 14.8px;
+    color: var(--muted);
+    line-height: 1.85;
+    margin-bottom: 20px;
+    font-weight: 300;
+  }
+  .research-photo-wrap {
+    margin: 22px 0 20px;
+  }
+  .research-photo-wrap .story-fig-img {
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+  }
+  .research-photo-wrap img {
+    object-position: center 15%;
+  }
+  .all-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--blue);
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+  }
+  .all-link .arr {
+    transition: transform 0.2s;
+    display: inline-block;
+  }
+  .all-link:hover .arr {
+    transform: translateX(5px);
+  }
+  .research-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .rcard {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .rcard:hover {
+    border-color: var(--midblue);
+    box-shadow: 0 6px 20px rgba(21, 96, 189, 0.08);
+  }
+  .rcard.open {
+    background: var(--paleblue);
+    border-color: var(--midblue);
+  }
+  .rcard-trigger {
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    border: 0;
+    padding: 20px 24px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    cursor: pointer;
+    color: inherit;
+  }
+  .rcard-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .rtag {
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.7px;
+    text-transform: uppercase;
+    color: var(--blue);
+    background: var(--iceblue);
+    padding: 3px 9px;
+    border-radius: 999px;
+  }
+  .rtag.is-new {
+    color: var(--warm-accent);
+    background: var(--warm-soft);
+  }
+  .rcard-sub {
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .rcard h3 {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--navy);
+    line-height: 1.5;
+  }
+  .rcard-icon {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: var(--blue);
+    font-size: 16px;
+    line-height: 1;
+    margin-top: 2px;
+    transition: transform 0.25s ease, background 0.2s, border-color 0.2s;
+  }
+  .rcard.open .rcard-icon {
+    transform: rotate(45deg);
+    background: var(--midblue);
+    border-color: var(--midblue);
+    color: #fff;
+  }
+  .rcard-panel {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.28s ease;
+  }
+  .rcard.open .rcard-panel {
+    grid-template-rows: 1fr;
+  }
+  .rcard-panel-inner {
+    overflow: hidden;
+  }
+  .rcard-body {
+    padding: 0 24px 22px;
+    font-size: 13.8px;
+    color: var(--muted);
+    line-height: 1.82;
+    font-weight: 300;
+  }
+  .rcard-body strong {
+    color: var(--navy);
+    font-weight: 600;
+  }
+
+  /* ── BUILDING / PROJECTS (2 crisp interactive cards) ── */
+  .building-section {
+    background: var(--white);
+  }
+  .build-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+  .bcard {
+    background: var(--offwhite);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 32px 28px 28px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+  }
+  .bcard:hover {
+    transform: translateY(-3px);
+    border-color: var(--midblue);
+    box-shadow: 0 12px 30px rgba(21, 96, 189, 0.1);
+  }
+  .bcard-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  .bcard-status {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--blue);
+    background: var(--iceblue);
+    padding: 4px 12px;
+    border-radius: 999px;
+    letter-spacing: 0.3px;
+  }
+  .bcard-tag {
+    font-size: 11.5px;
+    color: var(--muted);
+    font-weight: 500;
+  }
+  .bcard h3 {
+    font-family: 'Libre Baskerville', Georgia, serif;
+    font-size: 21px;
+    color: var(--navy);
+    margin-bottom: 4px;
+    line-height: 1.3;
+  }
+  .bcard .zh-note {
+    margin-bottom: 18px;
+    display: block;
+  }
+  .bcard-block {
+    margin-bottom: 14px;
+  }
+  .bcard-kicker {
+    font-size: 10.5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: var(--midblue);
+    margin-bottom: 4px;
+  }
+  .bcard p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.78;
+    font-weight: 300;
+  }
+  .bcard-actions {
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px dashed #c8daf0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .proj-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--navy);
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 7px;
+    font-size: 13.5px;
+    font-weight: 600;
+    text-decoration: none;
+    border: 0;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+  }
+  .proj-btn:hover {
+    background: var(--blue);
+    transform: translateY(-1px);
+  }
+  .proj-btn svg {
+    width: 15px;
+    height: 15px;
+  }
+  .proj-btn.is-pending {
+    background: var(--paleblue);
+    color: var(--blue);
+    border: 1px solid var(--border);
+  }
+  .proj-btn.is-pending:hover {
+    background: var(--iceblue);
+  }
+  .proj-btn-note {
+    font-size: 12px;
+    color: #6b7f99;
+  }
+  .proj-embed-wrap {
+    margin-top: 16px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--white);
+    display: none;
+  }
+  .proj-embed-wrap.show {
+    display: block;
+  }
+  .proj-embed-wrap iframe {
+    width: 100%;
+    height: 520px;
+    border: 0;
+    display: block;
+  }
+  .proj-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--paleblue);
+    color: var(--blue);
+    border: 1px solid var(--border);
+    padding: 9px 14px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+  }
+  .proj-btn-secondary:hover {
+    background: var(--iceblue);
+    border-color: var(--midblue);
+  }
+  .proj-btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  .bcard.is-expanded {
+    grid-column: 1 / -1;
+  }
+  .proj-inline-hint {
+    margin-top: 12px;
+    font-size: 12.2px;
+    color: var(--blue);
+    background: var(--paleblue);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 9px 12px;
+    line-height: 1.55;
+    display: none;
+  }
+  .proj-inline-hint.show {
+    display: block;
+  }
+  .proj-inline-hint code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 11.5px;
+    background: rgba(21, 96, 189, 0.1);
+    padding: 1px 5px;
+    border-radius: 4px;
+  }
+
+  /* ── LATAM / SPANISH ── */
+  .latam-section {
+    background: var(--warm-bg);
+    border-top: 1px solid var(--warm-border);
+    border-bottom: 1px solid var(--warm-border);
+  }
+  .latam-section .sec-label::before { background: var(--warm-accent); }
+  .latam-section .sec-label span { color: var(--warm-accent); }
+  .latam-section .sec-lead { color: var(--muted-warm); }
+
+  .essay-feature {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 0;
+    background: var(--warm-card);
+    border: 1px solid var(--warm-border);
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 24px;
+    box-shadow: 0 8px 24px rgba(130, 72, 42, 0.06);
+  }
+  .essay-feature.is-cool {
+    background: var(--paleblue);
+    border-color: var(--border);
+    box-shadow: 0 8px 24px rgba(21, 96, 189, 0.06);
+  }
+  .essay-feature-media {
+    cursor: zoom-in;
+    overflow: hidden;
+    position: relative;
+    min-height: 290px;
+  }
+  .essay-feature-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+  .essay-feature-media:hover img {
+    transform: scale(1.03);
+  }
+  .essay-feature-badge {
+    position: absolute;
+    left: 14px;
+    bottom: 14px;
+    background: rgba(10, 37, 64, 0.72);
+    backdrop-filter: blur(6px);
+    color: #fff;
+    font-size: 11.5px;
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+  .essay-feature-body {
+    padding: 34px 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .essay-kicker {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--warm-accent);
+    margin-bottom: 10px;
+  }
+  .essay-feature.is-cool .essay-kicker {
+    color: var(--blue);
+  }
+  .essay-feature-body h3 {
+    font-family: 'Noto Serif SC', 'Libre Baskerville', Georgia, serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 4px;
+    line-height: 1.35;
+  }
+  .essay-subtitle {
+    font-size: 12.5px;
+    color: #826e5c;
+    margin-bottom: 16px;
+  }
+  .essay-feature.is-cool .essay-subtitle {
+    color: var(--muted);
+  }
+  .essay-excerpt {
+    font-family: 'Noto Serif SC', 'PingFang SC', Georgia, serif;
+    font-size: 14.5px;
+    line-height: 1.9;
+    color: var(--muted-warm);
+    margin-bottom: 24px;
+  }
+  .essay-feature.is-cool .essay-excerpt {
+    color: var(--muted);
+  }
+  .essay-read-btn {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--warm-accent);
+    color: #fff;
+    border: 0;
+    padding: 11px 22px;
+    border-radius: 7px;
+    font-size: 13.8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+  }
+  .essay-read-btn:hover {
+    background: #9f4d2c;
+    transform: translateY(-1px);
+  }
+  .essay-feature.is-cool .essay-read-btn {
+    background: var(--midblue);
+  }
+  .essay-feature.is-cool .essay-read-btn:hover {
+    background: var(--blue);
+  }
+
+  .latam-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+  .lcard {
+    background: var(--warm-card);
+    border: 1px solid var(--warm-border);
+    border-radius: 14px;
+    padding: 26px 22px;
+    transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+  }
+  .lcard:hover {
+    transform: translateY(-3px);
+    border-color: var(--warm-accent);
+    box-shadow: 0 10px 24px rgba(130, 72, 42, 0.09);
+  }
+  .lcard-index {
+    font-family: 'Libre Baskerville', Georgia, serif;
+    font-style: italic;
+    font-size: 12.5px;
+    color: var(--warm-accent);
+    margin-bottom: 10px;
+    display: block;
+  }
+  .lcard h3 {
+    font-family: 'Libre Baskerville', Georgia, serif;
+    font-size: 16.5px;
+    color: var(--navy);
+    margin-bottom: 4px;
+    line-height: 1.35;
+  }
+  .lcard .zh-note {
+    color: #826e5c;
+    display: block;
+    margin-bottom: 12px;
+  }
+  .lcard p {
+    font-size: 13.5px;
+    color: var(--muted-warm);
+    line-height: 1.78;
+    font-weight: 300;
+  }
+  .lcard em {
+    font-style: italic;
+    color: var(--warm-accent);
+    font-weight: 400;
+  }
+  .latam-pill {
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--warm-accent);
+    background: var(--warm-soft);
+    padding: 4px 11px;
+    border-radius: 999px;
+  }
+
+  /* ── FIELD NOTES & WRITING ── */
+  .field-section {
+    background: var(--white);
+  }
+  .trail-photo-pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    padding: 14px;
+    background: #e2eeff;
+    align-items: stretch;
+  }
+  .trail-photo-pair .mini-photo {
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    cursor: zoom-in;
+    aspect-ratio: 3 / 4;
+  }
+  .trail-photo-pair .mini-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.45s ease;
+  }
+  .trail-photo-pair .mini-photo:hover img {
+    transform: scale(1.03);
+  }
+  .trail-photo-pair .essay-feature-badge {
+    left: 10px;
+    bottom: 10px;
+    font-size: 10.5px;
+    padding: 3px 9px;
+  }
+
+  .trail-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 26px;
+  }
+  .tcard {
+    background: var(--offwhite);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px 20px;
+  }
+  .tcard-label {
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin-bottom: 8px;
+  }
+  .tcard h3 {
+    font-family: 'Libre Baskerville', Georgia, serif;
+    font-size: 15.5px;
+    color: var(--navy);
+    margin-bottom: 8px;
+    line-height: 1.35;
+  }
+  .tcard p {
+    font-size: 13.3px;
+    color: var(--muted);
+    line-height: 1.75;
+    font-weight: 300;
+  }
+
+  .ledger {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    background: var(--offwhite);
+  }
+  .ledger-head {
+    padding: 13px 22px;
+    background: var(--paleblue);
+    border-bottom: 1px solid var(--border);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: var(--blue);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .ledger-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 2.2fr) auto;
+    gap: 18px;
+    align-items: center;
+    padding: 18px 22px;
+    background: var(--white);
+    border-bottom: 1px solid #e6eef9;
+  }
+  .ledger-row:last-child { border-bottom: 0; }
+  .ledger-title {
+    font-family: 'Noto Serif SC', 'Libre Baskerville', Georgia, serif;
+    font-size: 15.5px;
+    font-weight: 600;
+    color: var(--navy);
+    line-height: 1.4;
+  }
+  .ledger-desc {
+    font-size: 13.2px;
+    color: var(--muted);
+    font-weight: 300;
+    line-height: 1.65;
+  }
+  .ledger-btn {
+    background: var(--iceblue);
+    color: var(--blue);
+    border: 0;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 999px;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+  }
+  .ledger-btn:hover {
+    background: var(--midblue);
+    color: #fff;
+  }
+  .ledger-btn.is-warm {
+    background: var(--warm-soft);
+    color: var(--warm-accent);
+  }
+  .ledger-btn.is-warm:hover {
+    background: var(--warm-accent);
+    color: #fff;
+  }
+  .status-pill {
+    display: inline-block;
+    background: #edf2f8;
+    color: var(--muted);
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  /* ── INTERESTS ── */
+  .interests-section {
+    background: var(--offwhite);
+  }
+  .int-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+  }
+  .int-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 26px 20px;
+    text-align: left;
+    transition: border-color 0.25s, box-shadow 0.25s, transform 0.25s;
+  }
+  .int-card:hover {
+    border-color: var(--skyblue);
+    box-shadow: 0 8px 22px rgba(21, 96, 189, 0.09);
+    transform: translateY(-3px);
+  }
+  .int-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: var(--paleblue);
+    color: var(--blue);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 14px;
+  }
+  .int-icon svg { width: 19px; height: 19px; }
+  .int-card h3 {
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 7px;
+  }
+  .int-card p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.75;
+    font-weight: 300;
+  }
+
+  /* ── CONTACT ── */
+  .contact-section {
+    background: var(--navy);
+    padding: 78px 36px;
+  }
+  .contact-inner {
+    display: grid;
+    grid-template-columns: 1.2fr 0.9fr;
+    gap: 52px;
+    align-items: center;
+  }
+  .contact-section .sec-label::before { background: var(--skyblue); }
+  .contact-section .sec-label span { color: var(--skyblue); }
+  .contact-section .sec-title { color: #fff; margin-bottom: 14px; }
+  .contact-desc {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.65);
+    line-height: 1.85;
+    margin-bottom: 28px;
+    font-weight: 300;
+    max-width: 520px;
+  }
+  .contact-chips {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+  .chip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 8px;
+    padding: 13px 16px;
+    border-left: 3px solid var(--skyblue);
+    transition: background 0.2s;
+  }
+  .chip:hover { background: rgba(255, 255, 255, 0.1); }
+  .chip-main {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+  }
+  .chip-svg {
+    width: 16px;
+    height: 16px;
+    color: var(--skyblue);
+    flex-shrink: 0;
+  }
+  .chip a, .chip span {
+    color: rgba(255, 255, 255, 0.84);
+    text-decoration: none;
+    font-size: 13.8px;
+    overflow-wrap: anywhere;
+  }
+  .chip a:hover {
+    color: #fff;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .copy-btn {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 11.5px;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background 0.2s, color 0.2s;
+  }
+  .copy-btn:hover { background: rgba(91, 164, 245, 0.28); color: #fff; }
+  .copy-btn.copied {
+    background: rgba(110, 231, 183, 0.22);
+    border-color: rgba(110, 231, 183, 0.5);
+    color: #a7f3d0;
+  }
+  .cta-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 15px 28px;
+    border-radius: 7px;
+    font-weight: 600;
+    font-size: 14.5px;
+    text-decoration: none;
+    transition: background 0.2s, border-color 0.2s, transform 0.2s, color 0.2s;
+    letter-spacing: 0.2px;
+    width: 100%;
+    text-align: center;
+  }
+  .cta-filled { background: var(--midblue); color: #fff; }
+  .cta-filled:hover { background: #4998ea; transform: translateY(-1px); }
+  .cta-outline {
+    border: 1.5px solid rgba(255, 255, 255, 0.3);
+    color: rgba(255, 255, 255, 0.86);
+  }
+  .cta-outline:hover { border-color: rgba(255, 255, 255, 0.78); color: #fff; }
+  .cta-note {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.45);
+    text-align: center;
+    margin-top: 2px;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--navy-deep);
+    color: rgba(255, 255, 255, 0.44);
+    padding: 24px 36px;
+    font-size: 12.2px;
+    letter-spacing: 0.2px;
+  }
+  .footer-inner {
+    max-width: var(--container);
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+  }
+  footer a { color: rgba(255, 255, 255, 0.56); text-decoration: none; }
+  footer a:hover { color: #fff; }
+
+  /* ── ESSAY READER MODAL ── */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(6, 20, 38, 0.72);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    z-index: 300;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .modal-backdrop.open {
+    display: flex;
+  }
+  .reader-dialog {
+    background: #fffefb;
+    color: #1c2430;
+    width: 100%;
+    max-width: 740px;
+    max-height: 88vh;
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.42);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+  }
+  .reader-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 22px;
+    background: #f5f2eb;
+    border-bottom: 1px solid #e6dfd2;
+    flex-shrink: 0;
+  }
+  .reader-meta-pill {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--warm-accent);
+    letter-spacing: 0.6px;
+  }
+  .reader-bar-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .reader-copy-link {
+    background: #fff;
+    border: 1px solid #dfd7c8;
+    color: #5f5348;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 5px 11px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .reader-copy-link:hover {
+    border-color: var(--warm-accent);
+    color: var(--warm-accent);
+  }
+  .reader-close {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid #dfd7c8;
+    background: #fff;
+    color: #1c2430;
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .reader-close:hover {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: #fff;
+  }
+  .reader-scroll {
+    overflow-y: auto;
+    padding: 36px 42px 46px;
+  }
+  .reader-scroll h2 {
+    font-family: 'Noto Serif SC', 'Libre Baskerville', Georgia, serif;
+    font-size: 28px;
+    color: var(--navy);
+    line-height: 1.3;
+    margin-bottom: 8px;
+  }
+  .reader-sub {
+    font-size: 13px;
+    color: #7c6f63;
+    margin-bottom: 24px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #ebe4d8;
+  }
+  .reader-hero-img {
+    width: 100%;
+    max-height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 26px;
+  }
+  .reader-prose p {
+    font-family: 'Noto Serif SC', 'PingFang SC', 'Hiragino Sans GB', Georgia, serif;
+    font-size: 16px;
+    line-height: 2.02;
+    color: #243040;
+    margin-bottom: 18px;
+    text-align: justify;
+  }
+  .reader-prose p:last-child {
+    margin-bottom: 0;
+  }
+  .reader-signoff {
+    margin-top: 28px;
+    padding-top: 16px;
+    border-top: 1px dashed #dcd4c6;
+    font-size: 12.5px;
+    color: #7c6f63;
+  }
+
+  /* ── LIGHTBOX ── */
+  .lightbox-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(6, 16, 30, 0.88);
+    backdrop-filter: blur(6px);
+    z-index: 320;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 28px;
+    cursor: zoom-out;
+  }
+  .lightbox-backdrop.open { display: flex; }
+  .lightbox-inner {
+    max-width: min(1000px, 94vw);
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    cursor: default;
+  }
+  .lightbox-inner img {
+    max-width: 100%;
+    max-height: 78vh;
+    border-radius: 10px;
+    object-fit: contain;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+  }
+  .lightbox-cap {
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 13px;
+    text-align: center;
+  }
+
+  /* ── REVEAL ── */
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+    .reveal.in-view {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 980px) {
+    .hero-inner {
+      grid-template-columns: 1fr 250px;
+      gap: 36px;
+    }
+    .now-layout,
+    .research-layout,
+    .contact-inner,
+    .essay-feature {
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+    .essay-feature { gap: 0; }
+    .essay-feature-media { min-height: 240px; max-height: 360px; }
+    .latam-grid,
+    .trail-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .int-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .ledger-row {
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    .ledger-btn, .status-pill { justify-self: start; }
+  }
+
+  @media (max-width: 780px) {
+    nav { padding: 0 20px; }
+    .nav-toggle { display: inline-flex; }
+    .nav-links {
+      display: none;
+      position: absolute;
+      top: var(--nav-h);
+      left: 0;
+      right: 0;
+      background: var(--navy-deep);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      flex-direction: column;
+      align-items: stretch;
+      padding: 12px 20px 18px;
+      gap: 4px;
+    }
+    .nav-links.open { display: flex; }
+    .nav-links a {
+      padding: 10px 4px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 13px;
+    }
+    .nav-links a:last-child { border-bottom: 0; }
+
+    .hero { padding: 44px 20px 52px; }
+    .hero-inner { grid-template-columns: 1fr; gap: 32px; }
+    .hero-photo-wrap { justify-self: start; max-width: 240px; }
+
+    section, .contact-section { padding: 58px 20px; }
+    .now-list,
+    .build-grid,
+    .latam-grid,
+    .trail-grid,
+    .int-grid {
+      grid-template-columns: 1fr;
+    }
+    .essay-feature-body { padding: 26px 22px; }
+    .reader-scroll { padding: 26px 22px 34px; }
+    .reader-scroll h2 { font-size: 23px; }
+    .reader-prose p { font-size: 15px; line-height: 1.92; text-align: left; }
+    .modal-backdrop { padding: 12px; }
+    footer { padding: 22px 20px; }
+    .chip { flex-wrap: wrap; }
+  }
 </style>
 </head>
 <body>
 
-<nav>
-  <a href="#" class="nav-name">Yutong Liu</a>
-  <div class="nav-links">
-    <a href="#about">About</a>
-    <a href="#research">Research</a>
-    <a href="#writing">Writing</a>
-    <a href="#interests">Interests</a>
-    <a href="#contact">Contact</a>
+<nav aria-label="Primary navigation">
+  <div class="nav-inner">
+    <a href="#about" class="nav-name">Yutong Liu</a>
+    <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="#now">Now</a>
+      <a href="#research">Research</a>
+      <a href="#building">Building</a>
+      <a href="#latam">LatAm</a>
+      <a href="#field-notes">Field Notes</a>
+      <a href="#interests">Interests</a>
+      <a href="#contact">Contact</a>
+    </div>
   </div>
 </nav>
 
 <!-- HERO -->
-<div class="hero" id="about">
-  <div class="hero-bg">
+<header class="hero" id="about">
+  <div class="hero-bg" aria-hidden="true">
     <div class="hero-grid"></div>
     <div class="hero-circle1"></div>
     <div class="hero-circle2"></div>
   </div>
-  <div class="hero-photo-wrap">
-    <img class="hero-photo" src="photo.jpg" alt="Yutong Liu" />
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-tag">✦ Peking University · Economics &amp; Spanish</div>
+      <h1>Yutong<br><em>Liu</em></h1>
+      <p class="hero-motto"><span>Regressing</span> what moves me. <span>Writing</span> what stays.</p>
+      <p class="hero-status">Just back from an exchange at UCSD — studying Spanish, keeping an eye on Latin American markets, and still chasing questions that don't sit neatly inside a spreadsheet.</p>
+      <div class="hero-btns">
+        <a href="#building" class="btn-primary">See what I'm building</a>
+        <a href="#field-notes" class="btn-ghost">Read essays</a>
+        <a href="CV_YutongLiu_Master_2026.pdf" class="hero-text-link" target="_blank" rel="noopener">CV (PDF) ↗</a>
+      </div>
+    </div>
+    <div class="hero-photo-wrap">
+      <div class="hero-photo-frame">
+        <img class="hero-photo" src="1.jpg" alt="Portrait of Yutong Liu">
+      </div>
+      <div class="hero-photo-caption">
+        <span><span class="hero-dot"></span>Beijing · PKU NSD</span>
+        <span>EN / 中文 / ES</span>
+      </div>
+    </div>
   </div>
-  <div class="hero-text">
-    <div class="hero-tag">✦ Peking University · Economics</div>
-    <h1>Yutong<br><em>Liu</em></h1>
-    <p class="hero-sub"><span class="hl">Regressing</span> what moves me. <span class="hl">Writing</span> what stays.</p>
-    <div class="hero-btns">
-      <a href="#contact" class="btn-primary">Contact me</a>
-      <a href="#research" class="btn-ghost">View research</a>
+</header>
+
+<main>
+  <!-- NOW -->
+  <section class="now-section" id="now">
+    <div class="wrap now-layout reveal">
+      <div>
+        <div class="sec-label"><span>Now</span></div>
+        <h2 class="sec-title">What I'm up to right now</h2>
+        <div class="now-meta">Updated Dec 2026</div>
+        <p class="now-desc">A small snapshot updated once a semester — no need to wait for a major milestone to keep the lights on.</p>
+        <div class="now-photo-wrap">
+          <figure class="story-fig" data-lightbox="assets/ucsd-fallen-star.jpg" data-caption="Fallen Star at UC San Diego — the little blue house perched on the corner of Jacobs Hall.">
+            <div class="story-fig-img">
+              <img src="assets/ucsd-fallen-star.jpg" alt="Fallen Star sculpture perched atop a building at UC San Diego">
+            </div>
+            <figcaption class="story-cap">Fallen Star · UC San Diego exchange, 2026</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="now-list">
+        <div class="now-item">
+          <h3>Back from UCSD</h3>
+          <p>Fresh off my exchange semester in San Diego, settling back into Beijing and turning coursework and trail notes into longer projects.</p>
+        </div>
+        <div class="now-item">
+          <h3>Preparing for DELE B2</h3>
+          <p>Studying Spanish beyond the textbook — reading essays and literature while building tools I actually open every day.</p>
+        </div>
+        <div class="now-item">
+          <h3>Watching LatAm markets</h3>
+          <p>Keeping a close eye on Latin America, from local payment friction and cross-border checkout to how people actually transact.</p>
+        </div>
+        <div class="now-item">
+          <h3>Writing &amp; shipping</h3>
+          <p>Extending my labor research into gender economics, publishing essays directly here without waiting for permission, and building interactive demos.</p>
+        </div>
+        <p class="now-footnote">Next refresh: next semester · Inspired by the simple idea that a personal website should feel alive.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESEARCH -->
+  <section class="research-section" id="research">
+    <div class="wrap research-layout reveal">
+      <div class="research-intro">
+        <div class="sec-label"><span>Latest Research</span></div>
+        <h2 class="sec-title">What I'm<br>working on</h2>
+        <p>I study how people make decisions under uncertainty — gig workers responding to incentives, gender dynamics in labor markets, elderly adults navigating digital life, and consumers weighing health choices.</p>
+        <div class="research-photo-wrap">
+          <figure class="story-fig" data-lightbox="assets/speaking-stage.jpg" data-caption="Presenting on stage — turning spreadsheets and regressions into stories people actually care about.">
+            <div class="story-fig-img">
+              <img src="assets/speaking-stage.jpg" alt="Yutong Liu speaking on stage with a microphone">
+            </div>
+            <figcaption class="story-cap">Presenting on stage · Beijing</figcaption>
+          </figure>
+        </div>
+        <a href="#building" class="all-link">See what I'm building <span class="arr">→</span></a>
+      </div>
+      <div class="research-cards">
+
+        <article class="rcard open">
+          <button type="button" class="rcard-trigger" aria-expanded="true">
+            <div>
+              <div class="rcard-meta">
+                <span class="rtag">Completed</span>
+                <span class="rcard-sub">Supervised by Prof. Zhang Dandan</span>
+              </div>
+              <h3>Gig Worker Labor Supply: Extreme Weather &amp; Platform Pricing Incentives</h3>
+            </div>
+            <span class="rcard-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="rcard-panel">
+            <div class="rcard-panel-inner">
+              <div class="rcard-body">
+                Using minute-level weather alerts, real-time order flows, and rider-level characteristics from a leading instant-delivery platform, this project examines how extreme weather (rainstorms, heatwaves) and dynamic surge pricing jointly affect rider labor supply. Employs regression discontinuity designs and robustness checks to examine supply elasticity and heterogeneous responses across rider groups. <strong>Paper completed.</strong>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="rcard">
+          <button type="button" class="rcard-trigger" aria-expanded="false">
+            <div>
+              <div class="rcard-meta">
+                <span class="rtag is-new">Challenge Cup</span>
+                <span class="rcard-sub">PKU 35th Challenge Cup “AI+” · Applied Economics</span>
+              </div>
+              <h3>How Do Open Weights Reshape Token Value Return? Endogenous Pricing, Open-Core Games &amp; Multi-Source Evidence</h3>
+            </div>
+            <span class="rcard-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="rcard-panel">
+            <div class="rcard-panel-inner">
+              <div class="rcard-body">
+                Pairs a SymPy-verified 3-stage sequential game (Hotelling-Bertrand endogenous pricing, Open-Core layering &amp; subsidy distortion) with OpenRouter Pulse (50 models, 3,304 windows), Hugging Face HF40, Zhipu/MiniMax/Kimi disclosures, and COSPA (336 coding tasks), plus an N=30 Monte Carlo multi-agent sandbox. Shows why raw Token volume diverges from value capture (China group: 72.3% volume vs. 47.6% list-price spend; Zhipu API gross profit covers 9.5% of R&amp;D) and how coordinated governance (S4) raises R&amp;D recovery to 23.0% while doubling dual-backup coverage to 52.1%. <strong><a href="projects/token-sandbox.html" target="_blank" rel="noopener" style="color:var(--blue)">Launch sandbox ↗</a> · <a href="projects/token-value-return-paper.docx" download style="color:var(--blue)">Download blind-review draft (.docx)</a></strong>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="rcard">
+          <button type="button" class="rcard-trigger" aria-expanded="false">
+            <div>
+              <div class="rcard-meta">
+                <span class="rtag is-new">New</span>
+                <span class="rcard-sub">Prof. Esfahani's Gender Economics Course</span>
+              </div>
+              <h3>Gender Economics Term Paper</h3>
+            </div>
+            <span class="rcard-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="rcard-panel">
+            <div class="rcard-panel-inner">
+              <div class="rcard-body">
+                A term paper for Prof. Esfahani's Gender Economics class that connects directly to my ongoing labor research — looking at how gender intersects with incentives, constraints, and everyday labor choices. Putting this here to show the research thread growing rather than sitting in separate silos. <strong>Final paper title &amp; summary coming soon.</strong>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="rcard">
+          <button type="button" class="rcard-trigger" aria-expanded="false">
+            <div>
+              <div class="rcard-meta">
+                <span class="rtag">Manuscript completed</span>
+                <span class="rcard-sub">Mixed-methods</span>
+              </div>
+              <h3>Behavioral Economics of Preventive Health Consumption</h3>
+            </div>
+            <span class="rcard-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="rcard-panel">
+            <div class="rcard-panel-inner">
+              <div class="rcard-body">
+                A mixed-methods study examining whether preventive health consumption (supplements, check-ups, wellness products) reflects rational investment or anxiety-driven behavior. Combines quantitative survey analysis with qualitative interviews to identify the behavioral mechanisms at play. <strong>Submitted to university competition; preparing for journal submission.</strong>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="rcard">
+          <button type="button" class="rcard-trigger" aria-expanded="false">
+            <div>
+              <div class="rcard-meta">
+                <span class="rtag">Manuscript completed</span>
+                <span class="rcard-sub">PKU Retired Faculty</span>
+              </div>
+              <h3>Digital Aging &amp; Well-being Among Retired University Faculty</h3>
+            </div>
+            <span class="rcard-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="rcard-panel">
+            <div class="rcard-panel-inner">
+              <div class="rcard-body">
+                A mixed-methods study on digital adoption preferences and perceived well-being among retired PKU faculty. Designed survey instruments and semi-structured interviews based on aging and social support frameworks, identifying determinants of technology adoption and their relationship to life satisfaction. <strong>Manuscript completed.</strong>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS / BUILDING -->
+  <section class="building-section" id="building">
+    <div class="wrap reveal">
+      <div class="sec-label"><span>Projects / Building</span></div>
+      <h2 class="sec-title">Things I'm making</h2>
+      <p class="sec-lead">Only things worth clicking. Not a resume section — just what I built, why I bothered, and a direct way to try it.</p>
+
+      <div class="build-grid">
+        <article class="bcard" data-project="latamCheckout">
+          <div class="bcard-top">
+            <span class="bcard-status">Live Prototype</span>
+            <span class="bcard-tag">LatAm · Product</span>
+          </div>
+          <h3>LatAm Checkout Prototype</h3>
+          <span class="zh-note">拉美通 · 拉美结账通原型</span>
+          <div class="bcard-block">
+            <div class="bcard-kicker">What I made</div>
+            <p>A clickable product prototype exploring cross-border checkout flows across Latin American markets — local currencies, payment habits, and the friction points where buyers hesitate or drop off.</p>
+          </div>
+          <div class="bcard-block">
+            <div class="bcard-kicker">Why I made it</div>
+            <p>Reading market memos only gets you halfway. Building the checkout flow makes regional payment friction concrete instead of hand-waving at a slide deck.</p>
+          </div>
+          <div class="bcard-actions" id="latamActions">
+            <div class="proj-btn-row">
+              <a class="proj-btn" href="https://muse.ai/s/la-mei-tong-nc78xyn6v3xvxp/YPEtJ3UxO6eEFE1aE-A2CgnTydpUDtnr9SfzlB5Mpag" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+                <span>Open prototype ↗</span>
+              </a>
+            </div>
+            <span class="proj-btn-note">Hosted on muse.ai</span>
+          </div>
+        </article>
+
+        <article class="bcard" data-project="tongether">
+          <div class="bcard-top">
+            <span class="bcard-status">Open Source Tool</span>
+            <span class="bcard-tag">Spanish · GitHub</span>
+          </div>
+          <h3>Tongether</h3>
+          <span class="zh-note">面向中文用户的西班牙语场景化学习工具</span>
+          <div class="bcard-block">
+            <div class="bcard-kicker">What I made</div>
+            <p>A scenario-based Spanish learning web tool tailored for Chinese learners — built around real dialogue contexts, everyday expressions, and DELE B2 preparation rather than isolated textbook drills.</p>
+          </div>
+          <div class="bcard-block">
+            <div class="bcard-kicker">Why I made it</div>
+            <p>Generic flashcard apps felt disconnected from how I read and speak Spanish. I wanted a lighter tool built around real scenes — one I'd actually open every day.</p>
+          </div>
+          <div class="bcard-actions" id="tongetherActions">
+            <div class="proj-btn-row">
+              <a class="proj-btn" href="https://github.com/Tongether/espanol-scenario-learn" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                <span>View on GitHub ↗</span>
+              </a>
+            </div>
+            <span class="proj-btn-note">Tongether/espanol-scenario-learn</span>
+          </div>
+        </article>
+
+        <article class="bcard" data-project="tokenGame">
+          <div class="bcard-top">
+            <span class="bcard-status">Interactive Sandbox</span>
+            <span class="bcard-tag">Game Theory · AI+</span>
+          </div>
+          <h3>Open-Ecosystem Token Game Sandbox</h3>
+          <span class="zh-note">开放生态多智能体博弈沙盘（原厂 vs 第三方）</span>
+          <div class="bcard-block">
+            <div class="bcard-kicker">What I made</div>
+            <p>An offline interactive simulator backed by Python (N=30 Monte Carlo) and a SymPy-verified 3-stage SPNE model — calibrated on OpenRouter Pulse (3,304 windows), Qwen 27B, Zhipu 2026H1 (9.5%), Kimi (37.9%), and COSPA (336 tasks). Toggle regimes S1–S4, openness (a_B, a_V), subsidy rules, migration cost τ, and revenue sharing in real time.</p>
+          </div>
+          <div class="bcard-block">
+            <div class="bcard-kicker">Why I made it</div>
+            <p>Token volume doesn't automatically translate into lab profit. Built for PKU's 35th Challenge Cup (“AI+”) so anyone can test when Open-Core layering, task-based subsidies, and revenue sharing align incentives.</p>
+          </div>
+          <div class="bcard-actions" id="tokenGameActions">
+            <div class="proj-btn-row">
+              <a class="proj-btn" href="projects/token-sandbox.html" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+                <span>Open sandbox ↗</span>
+              </a>
+              <button type="button" class="proj-btn-secondary" data-preview-src="projects/token-sandbox.html" data-preview-target="tokenGameEmbedWrap" data-preview-title="Open-Ecosystem Token Game Sandbox">Preview inline</button>
+              <a class="proj-btn-secondary" href="projects/token-value-return-paper.docx" download>Paper (.docx) ↓</a>
+            </div>
+            <span class="proj-btn-note">Works offline · No backend</span>
+          </div>
+          <div class="proj-embed-wrap" id="tokenGameEmbedWrap"></div>
+        </article>
+
+        <article class="bcard" data-project="brazilOlist">
+          <div class="bcard-top">
+            <span class="bcard-status">Interactive Map</span>
+            <span class="bcard-tag">Brazil · 99,441 Orders</span>
+          </div>
+          <h3>Brasil E-Commerce Atlas (Olist)</h3>
+          <span class="zh-note">巴西 Olist 电商地图与 2018 里约差评归因案例</span>
+          <div class="bcard-block">
+            <div class="bcard-kicker">What I made</div>
+            <p>A trilingual (中文/ES/EN) SVG map exploring all 27 Brazilian states on 99,441 real Olist orders — Buyer↔Seller flow arcs, Boleto cash share, credit-card installments, delivery horizon, side-by-side state comparison, SQL viewer, and a forensic case study of Rio's Feb–Mar 2018 bad-review spike (10.4% → 36.2%).</p>
+          </div>
+          <div class="bcard-block">
+            <div class="bcard-kicker">Why I made it</div>
+            <p>Pairs directly with my LatAm checkout prototype: real order-level logistics and installment data make Latin American market friction measurable down to the state.</p>
+          </div>
+          <div class="bcard-actions" id="brazilOlistActions">
+            <div class="proj-btn-row">
+              <a class="proj-btn" href="projects/olist-brazil-atlas/index.html" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                </svg>
+                <span>Open map ↗</span>
+              </a>
+              <button type="button" class="proj-btn-secondary" data-preview-src="projects/olist-brazil-atlas/index.html" data-preview-target="brazilOlistEmbedWrap" data-preview-title="Brasil E-Commerce Atlas">Preview inline</button>
+              <a class="proj-btn-secondary" href="projects/olist-brazil-atlas/case.html" target="_blank" rel="noopener">RJ Case Study ↗</a>
+            </div>
+            <span class="proj-btn-note"><a href="https://tongether.github.io/olist-brazil-atlas/" target="_blank" rel="noopener" style="color:var(--blue);text-decoration:none">GitHub Pages mirror ↗</a></span>
+          </div>
+          <div class="proj-embed-wrap" id="brazilOlistEmbedWrap"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LATAM / SPANISH -->
+  <section class="latam-section" id="latam">
+    <div class="wrap reveal">
+      <div class="sec-label"><span>LatAm &amp; Español</span></div>
+      <h2 class="sec-title">Looking south, reading in Spanish</h2>
+      <p class="sec-lead">Economics teaches you to model a market from afar. Spanish, a museum night in Mexico City, and a Peruvian Uber driver remind you that markets are made of real streets, language, and <em>chifa</em>.</p>
+
+      <article class="essay-feature">
+        <div class="essay-feature-media" data-lightbox="assets/mexico-teotihuacan.jpg" data-caption="Teotihuacán, Mexico — visited right after cramming Maya and Aztec history on YouTube the night before.">
+          <img src="assets/mexico-teotihuacan.jpg" alt="View across the ruins and Pyramid of the Sun at Teotihuacán, Mexico">
+          <span class="essay-feature-badge">Teotihuacán · Mexico</span>
+        </div>
+        <div class="essay-feature-body">
+          <div class="essay-kicker">Essay · Full Text</div>
+          <h3>关于拉美</h3>
+          <div class="essay-subtitle">On Latin America · CDMX, <em>dualidad</em>, chifa &amp; Spanish accents</div>
+          <p class="essay-excerpt">“我其实一直想看《拉丁美洲：被割开的咽喉》，到现在也没有看真是惭愧。去 CDMX 人类学博物馆的前一天晚上还在油管上倍速地看着补课视频，企图把玛雅、阿兹特克、金字塔一股脑全记住，第二天醒来果然全都忘记了……”</p>
+          <button type="button" class="essay-read-btn" data-open-essay="latam">Read full essay →</button>
+        </div>
+      </article>
+
+      <div class="latam-grid">
+        <article class="lcard">
+          <span class="lcard-index">01 · Field</span>
+          <h3>Mexico Fieldwork</h3>
+          <span class="zh-note">墨西哥实地</span>
+          <p>Firsthand observations from spending time in Mexico — paying attention to how local commerce, everyday payments, and daily life actually run outside textbook summaries.</p>
+          <span class="latam-pill">Field observations</span>
+        </article>
+
+        <article class="lcard">
+          <span class="lcard-index">02 · Language</span>
+          <h3>DELE B2 in Progress</h3>
+          <span class="zh-note">DELE B2 备考中</span>
+          <p>Working steadily toward DELE B2 — pushing past classroom grammar toward reading real news, following debates, and eventually writing and working comfortably in Spanish.</p>
+          <span class="latam-pill">Exam prep</span>
+        </article>
+
+        <article class="lcard">
+          <span class="lcard-index">03 · Literature</span>
+          <h3>Spanish Reading</h3>
+          <span class="zh-note">西语阅读</span>
+          <p>Reading and writing in Spanish — exploring <em>Creación Literaria de España</em>, from <em>la Generación del 27</em> to contemporary voices. Part of PKU's Distinguished Foreign Language Talents Program.</p>
+          <span class="latam-pill">Dual degree · PKU</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIELD NOTES & WRITING -->
+  <section class="field-section" id="field-notes">
+    <div class="wrap reveal">
+      <div class="sec-label"><span>Field Notes &amp; Writing</span></div>
+      <h2 class="sec-title">Hiking, essays &amp; reading</h2>
+      <p class="sec-lead">Why wait for a magazine masthead? Submissions go out, full essays live right here — so anyone curious can read how I actually think and write.</p>
+
+      <article class="essay-feature is-cool">
+        <div class="trail-photo-pair">
+          <div class="mini-photo" data-lightbox="assets/trail-slot-canyon.jpg" data-caption="Pausing inside a sandstone slot canyon on the trail, 2026.">
+            <img src="assets/trail-slot-canyon.jpg" alt="Yutong Liu sitting inside a red sandstone slot canyon">
+            <span class="essay-feature-badge">On the trail</span>
+          </div>
+          <div class="mini-photo" data-lightbox="assets/lajolla-coast.jpg" data-caption="La Jolla coastline, San Diego — '所有的赞美属于你，La Jolla。'">
+            <img src="assets/lajolla-coast.jpg" alt="Golden hour coastline and cliffs in La Jolla, San Diego">
+            <span class="essay-feature-badge">La Jolla</span>
+          </div>
+        </div>
+        <div class="essay-feature-body">
+          <div class="essay-kicker">Essay · Full Text</div>
+          <h3>关于徒步</h3>
+          <div class="essay-subtitle">On Hiking · Arc'teryx, PrimaLoft, La Jolla &amp; urbanization</div>
+          <p class="essay-excerpt">“好吧，我必须承认，我不愿意称之为徒步，hiking 会是一个更好的替代。可能因为‘徒’这个字在中文里没有给我留下什么好的印象……而‘我要去徒步’就更接近于苦行僧的自我修炼……”</p>
+          <button type="button" class="essay-read-btn" data-open-essay="hiking">Read full essay →</button>
+        </div>
+      </article>
+
+      <div class="trail-grid">
+        <article class="tcard">
+          <div class="tcard-label">Trail Essays</div>
+          <h3>Published Right Here</h3>
+          <p>Pitching to magazines and publishing openly on my own corner of the web at the same time — the best portfolio is readable today.</p>
+        </article>
+        <article class="tcard">
+          <div class="tcard-label">San Diego</div>
+          <h3>San Diego Hiking Club</h3>
+          <p>Weekend trails, unfamiliar company, and learning a new city by its ridgelines during my exchange semester at UCSD.</p>
+        </article>
+        <article class="tcard">
+          <div class="tcard-label">Favorite Climb</div>
+          <h3>Cowles Mountain</h3>
+          <p>Switchbacks, dry brush, and wide morning views across San Diego — the hike that kept pulling me back between classes and reading.</p>
+        </article>
+      </div>
+
+      <div class="ledger">
+        <div class="ledger-head">
+          <span>Essays &amp; Reading Log</span>
+          <span>Read Online</span>
+        </div>
+        <div class="ledger-row">
+          <div class="ledger-title">关于徒步</div>
+          <div class="ledger-desc">Why I prefer "hiking", Arc'teryx's fossils, PrimaLoft, La Jolla, and loving urbanization anyway. (Also submitted to magazines.)</div>
+          <button type="button" class="ledger-btn" data-open-essay="hiking">Read essay →</button>
+        </div>
+        <div class="ledger-row">
+          <div class="ledger-title">关于拉美</div>
+          <div class="ledger-desc">Cramming for the CDMX museum, <em>dualidad</em>, spotting Spanish accents, and a Peruvian Uber driver who taught me about <em>chifa</em>.</div>
+          <button type="button" class="ledger-btn is-warm" data-open-essay="latam">Read essay →</button>
+        </div>
+        <div class="ledger-row">
+          <div class="ledger-title">Books in Progress</div>
+          <div class="ledger-desc">Behavioral economics, sociology, Chinese &amp; Spanish contemporary fiction — plus <em>Open Veins of Latin America</em> still glaring from the shelf.</div>
+          <span class="status-pill">Updated occasionally</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERESTS -->
+  <section class="interests-section" id="interests">
+    <div class="wrap reveal">
+      <div class="sec-label"><span>Beyond Research</span></div>
+      <h2 class="sec-title">Interests</h2>
+      <div class="int-grid">
+        <article class="int-card">
+          <span class="int-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m8 3 4 8 5-5 5 15H2L8 3z"/>
+            </svg>
+          </span>
+          <h3>Breath of the Wild</h3>
+          <p>100+ hours wandering Hyrule (旷野之息) — climbing every cliff I probably shouldn't, ignoring the main quest for shrines, and treating open worlds like fieldwork.</p>
+        </article>
+
+        <article class="int-card">
+          <span class="int-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18V5l12-2v13"/>
+              <circle cx="6" cy="18" r="3"/>
+              <circle cx="18" cy="16" r="3"/>
+            </svg>
+          </span>
+          <h3>Guzheng</h3>
+          <p>Grade 10 certified. Playing since childhood — music as slow thinking and a counterweight to spreadsheets.</p>
+        </article>
+
+        <article class="int-card">
+          <span class="int-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+            </svg>
+          </span>
+          <h3>Travel</h3>
+          <p>Most recently: Mexico and San Diego. Always looking for the version of a place that doesn't appear in photos.</p>
+        </article>
+
+        <article class="int-card">
+          <span class="int-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+          </span>
+          <h3>Debate</h3>
+          <p>Team captain, Guanghua Debate Society. Led the team to 3rd place at "PKU Blade." Competitive debate taught me that most arguments are about hidden assumptions.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <div class="wrap contact-inner reveal">
+      <div>
+        <div class="sec-label"><span>Contact</span></div>
+        <h2 class="sec-title">Get in touch</h2>
+        <p class="contact-desc">Always open to conversations about research, Latin American markets, building tools, essays, or a good trail. Reach out in English, Chinese, or Spanish.</p>
+        <div class="contact-chips">
+          <div class="chip">
+            <div class="chip-main">
+              <svg class="chip-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-10 6L2 7"/>
+              </svg>
+              <a href="mailto:ytliu2025@nsd.pku.edu.cn">ytliu2025@nsd.pku.edu.cn</a>
+            </div>
+            <button type="button" class="copy-btn" data-copy="ytliu2025@nsd.pku.edu.cn">Copy</button>
+          </div>
+          <div class="chip">
+            <div class="chip-main">
+              <svg class="chip-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-10 6L2 7"/>
+              </svg>
+              <a href="mailto:Tongetherwithu@gmail.com">Tongetherwithu@gmail.com</a>
+            </div>
+            <button type="button" class="copy-btn" data-copy="Tongetherwithu@gmail.com">Copy</button>
+          </div>
+          <div class="chip">
+            <div class="chip-main">
+              <svg class="chip-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>National School of Development, Peking University, Beijing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="cta-stack">
+        <a href="mailto:ytliu2025@nsd.pku.edu.cn" class="cta-btn cta-filled">Send an email</a>
+        <a href="CV_YutongLiu_Master_2026.pdf" class="cta-btn cta-outline" target="_blank" rel="noopener">Download CV (PDF)</a>
+        <p class="cta-note">Email is the best way to reach me — no phone number listed publicly.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>© 2026 Yutong Liu · Peking University</div>
+    <div>Updated Dec 2026 · <a href="mailto:ytliu2025@nsd.pku.edu.cn">ytliu2025@nsd.pku.edu.cn</a></div>
+  </div>
+</footer>
+
+<!-- ESSAY READER MODAL -->
+<div class="modal-backdrop" id="essayModal" role="dialog" aria-modal="true" aria-labelledby="essayTitle">
+  <div class="reader-dialog">
+    <div class="reader-bar">
+      <span class="reader-meta-pill" id="essayKicker">Essay</span>
+      <div class="reader-bar-actions">
+        <button type="button" class="reader-copy-link" id="copyEssayLink">Copy link</button>
+        <button type="button" class="reader-close" id="closeEssay" aria-label="Close essay reader">×</button>
+      </div>
+    </div>
+    <div class="reader-scroll" id="essayScroll">
+      <h2 id="essayTitle"></h2>
+      <div class="reader-sub" id="essaySub"></div>
+      <img class="reader-hero-img" id="essayImg" src="" alt="" style="display:none">
+      <div class="reader-prose" id="essayBody"></div>
+      <div class="reader-signoff" id="essaySignoff"></div>
     </div>
   </div>
 </div>
 
-
-
-<!-- RESEARCH -->
-<section class="research-section" id="research">
-  <div class="research-layout">
-    <div class="research-intro">
-      <div class="sec-label"><span>Latest Research</span></div>
-      <h2 class="sec-title">What I'm<br>working on</h2>
-      <p>I study how people make decisions under uncertainty — gig workers responding to incentives, elderly adults navigating digital life, and consumers weighing health choices. My work combines high-frequency platform data, causal inference, and qualitative methods.</p>
-      <a href="#" class="all-link">All projects <span class="arr">→</span></a>
-    </div>
-    <div class="research-cards">
-
-      <div class="rcard" onclick="this.classList.toggle('open')">
-        <div class="rcard-bar"></div>
-        <h3>Gig Worker Labor Supply: Extreme Weather &amp; Platform Pricing Incentives</h3>
-        <div class="rcard-body">Supervised by Prof. Zhang Dandan. Using minute-level weather alerts, real-time order flows, and rider-level characteristics from a leading instant-delivery platform, this project examines how extreme weather (rainstorms, heatwaves) and dynamic surge pricing jointly affect rider labor supply. Employs regression discontinuity designs; provides a data-driven framework for optimizing dynamic pricing during capacity-constrained periods. Manuscript in preparation.</div>
-        <div class="rcard-hint">Click to expand ↓</div>
-      </div>
-
-      <div class="rcard" onclick="this.classList.toggle('open')">
-        <div class="rcard-bar"></div>
-        <h3>Behavioral Economics of Preventive Health Consumption</h3>
-        <div class="rcard-body">A mixed-methods study examining whether preventive health consumption (supplements, check-ups, wellness products) reflects rational investment or anxiety-driven behavior. Combines quantitative survey analysis with qualitative interviews to identify the behavioral mechanisms at play. Manuscript completed; submitted to university competition; preparing for journal submission.</div>
-        <div class="rcard-hint">Click to expand ↓</div>
-      </div>
-
-      <div class="rcard" onclick="this.classList.toggle('open')">
-        <div class="rcard-bar"></div>
-        <h3>Digital Aging &amp; Well-being Among Retired University Faculty</h3>
-        <div class="rcard-body">A mixed-methods study on digital adoption preferences and perceived well-being among retired PKU faculty. Designed survey instruments and semi-structured interviews based on aging and social support frameworks. Identified determinants of technology adoption and their relationship to life satisfaction. Manuscript completed.</div>
-        <div class="rcard-hint">Click to expand ↓</div>
-      </div>
-
-    </div>
+<!-- PHOTO LIGHTBOX -->
+<div class="lightbox-backdrop" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+  <div class="lightbox-inner">
+    <img id="lightboxImg" src="" alt="">
+    <div class="lightbox-cap" id="lightboxCap"></div>
   </div>
-</section>
+</div>
 
-<!-- LITERARY -->
-<section class="literary-section" id="writing">
-  <div class="sec-label"><span>Literary Explorations</span></div>
-  <h2 class="sec-title">Writing &amp; Reading</h2>
-  <div class="lit-grid">
+<script>
+  // ── INLINE INTERACTIVE PROJECT PREVIEWS ──
+  // Both Token Sandbox and Brasil E-Commerce Atlas are bundled locally in projects/ for offline & GitHub Pages reliability.
+  document.querySelectorAll('[data-preview-src]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const wrap = document.getElementById(btn.getAttribute('data-preview-target'));
+      const card = btn.closest('.bcard');
+      const src = btn.getAttribute('data-preview-src');
+      const title = btn.getAttribute('data-preview-title') || 'Interactive project preview';
+      if (!wrap || !card) return;
+      const showing = wrap.classList.toggle('show');
+      card.classList.toggle('is-expanded', showing);
+      btn.textContent = showing ? 'Hide preview' : 'Preview inline';
+      if (showing && !wrap.querySelector('iframe')) {
+        const iframe = document.createElement('iframe');
+        iframe.src = src;
+        iframe.title = title;
+        iframe.loading = 'lazy';
+        wrap.appendChild(iframe);
+      }
+      if (showing) {
+        setTimeout(() => card.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 80);
+      }
+    });
+  });
 
-    <div class="lit-card">
-      <span class="lit-icon">✍️</span>
-      <h3>Personal &amp; Not-So-Academic Writing</h3>
-      <p>Essays, field notes, and reflections that don't fit neatly into a research paper. Observations from rural Xinjiang, the economics of everyday life, and the spaces between data and human experience.</p>
-      <div class="lit-status">Coming soon</div>
-    </div>
+  // ── FULL ESSAYS ──
+  const ESSAYS = {
+    hiking: {
+      kicker: 'Field Notes · 随笔',
+      title: '关于徒步',
+      subtitle: 'Yutong Liu · San Diego / UCSD Exchange · 2026',
+      img: 'assets/lajolla-coast.jpg',
+      imgAlt: 'La Jolla coastline in San Diego',
+      signoff: '写于 UCSD 交换期间 · 同步投稿中，网站先行发布全文。',
+      paragraphs: [
+        '好吧，我必须承认，我不愿意称之为徒步，hiking 会是一个更好的替代。可能因为“徒”这个字在中文里没有给我留下什么好的印象，“徒劳无功”“老大徒伤悲”，连带着“徒步”都给我一种“白白地走路”之感，令人不禁联想到不断把巨石推到山顶的西西弗斯——我们一般会说他的工作是“徒劳”，其实同时也是“徒步”。Hiking 就不一样，整个音节就给人一种积极向上之感。比如说“let’s go hiking”，我几乎可以想见我的白女同学用唱歌一样的语调说出这句话，而“我要去徒步”就更接近于苦行僧的自我修炼。那么接下来我们就用 hiking 指代这种行为，当然不仅限于走路，连同 walking, taking selfies and afterward picnicking 都算在内。',
+        '我常常会想，我们为什么会产生徒步的需求，并且在近几年仿佛愈演愈烈呢？当然有一种说法是 Covid 以后，人们更加珍惜和自然的连结，想要 back to nature；还有一种说法是户外品牌的大营销，具体的例子就是始祖鸟在国内的代理被安踏收购之后引起了一阵“捕鸟热潮”。这里也记录下我在一次徒步中听到的关于 Arc’teryx 这个名称的由来，我没有做官方的核实，但起码 sounds reasonable：它来自始祖鸟的学名 Archaeopteryx，archaeo 是古老的意思，和 archaeology 共享一个前缀，pteryx 是翅膀，所以这个词的字面意思是印在化石上的始祖鸟类的爪和翅，正好与其 logo 相呼应。讲到这里这位须发皆白的 grandpa 叹息着说大家都只在乎这个牌子，甚至都不知道它的名字究竟有什么意义，我只能说以我了解到的国内的情况来说，恐怕有过之而无不及。当然消费者没有义务了解品牌背景，为之花钱的人无论何时都不应该受到批评，但我始终会觉得，marketing 很重要的一部分就是品牌文化，尤其是在相对小众的圈子里。始祖鸟能跳过这一部分，直接把 logo 和高端建立联系，我影影约约地感觉其中有一些营销的手段，比如说 price as quality signal——当你无法判断一件冲锋衣的技术好坏时，价格就成了质量的证明。',
+        '当然一部分人会说如今经济形势不好了，叫大家再去买入晒出奢侈品已经动力不足了，所以资本的目光转而收割中产：一件很顶级的冲锋衣，也就是中千，和动辄六七位数的奢侈品来说还是不够看的，更别提其他一些用了先进科技或者高级材料的小件，小千甚至大几百就能买到，也是一种品味的彰显。比如说我也是最近才了解到棉服有一种科技叫 PrimaLoft，可以弥补我们普遍认为的棉服的缺点——比如厚重、吸水、不容易干。当然不研究这个的人会把棉服当作羽绒的下位替代，无论是价格还是保暖性能都略逊一筹，不过我们也会看到一些新的科技或技艺会使这种材料打破限制，不可否认这是有趣的。',
+        '对我来说究竟是此非彼并不重要，因为一个更显著的原因是我来到了 America。在城市里总有一些我不喜欢或者想逃避的东西，比如弥漫的大麻味、坐在街头的 homeless 以及一些不怀好意前来搭讪的男人（当然我不会因此贬低 La Jolla，这真的是非常文明且美丽的地方，我愿意长时间在 La Jolla Cove or La Jolla Shores 游荡，然后随时走入一家 Free People，并不去考虑什么人与自然的课题。所有的赞美属于你，La Jolla），以及一些更隐性的存在，比如“96.89 究竟能否 round up to get an A plus”或者“我要在多少次 policy evaluation 之后接入一次 policy improvement”。这些事情在 hiking 里就不存在了：在这里，如果你尽情地抽烟或者抽麻，可能会在一个大的坡度提升后得到 stroke or choke；我们也不再去在意 gender, identity, ethnic group 这些在城市里非常重要的东西，我只希望前面的人可以在坡上拉我一把，身后的人可以扶住我以防倒地。',
+        '但是我也会赞美 urbanization。手机、健全的 public transportation 以及人与人之间的连结是现代最好的三件事情。有了这三样东西，加上如果我能时不时在大自然中走一段 trail，生活还有什么更好的！'
+      ]
+    },
+    latam: {
+      kicker: 'LatAm Notes · 随笔',
+      title: '关于拉美',
+      subtitle: 'Yutong Liu · CDMX, San Diego & Beyond · 2026',
+      img: 'assets/mexico-teotihuacan.jpg',
+      imgAlt: 'Teotihuacán ruins in Mexico',
+      signoff: '写于 2026 · 持续更新拉美观察与西语阅读。',
+      paragraphs: [
+        '我其实一直想看《拉丁美洲：被割开的咽喉》，到现在也没有看真是惭愧。去 CDMX 人类学博物馆的前一天晚上还在油管上倍速地看着补课视频，企图把玛雅、阿兹特克、金字塔一股脑全记住，第二天醒来果然全都忘记了。',
+        '一个很有趣的概念是“dualidad”，或者更为人熟知的 duo（虽然后者是作为 iPhone 的一个型号或者商品促销时买一送一的一个 bundle），在这里的文化中，它代表变化的大自然以及因此变化的人类。',
+        '学了西语带给我的后遗症就是总是试图从他人的英文中听出西语口音（实在是 San Diego、Los Angeles、Las Vegas 说西语的人群太庞大了，我甚至感觉隐隐超过了英语）。',
+        '有一次我遇见一位来自 Peru 的 Uber driver，他得知我来自中国之后非常高兴。他告诉我在他的家乡有非常多中国投资的项目，给当地带来了非常多就业岗位，以及秘鲁的一道 comida que se llama chifa——是当地非常多广东的商人，用秘鲁的食材和家乡的口味融合，制作出的新品种。我当时以为是他模仿说“炒饭”的口音不标准，才会听起来像是“chifa”，加上他当时给我看的照片确实和炒饭非常类似，我并没有意识到这是一种非常受欢迎的融合料理。后来在脆上看到类似的分享，我才仔细搜索发现 chifa 其实有很多 variants，其丰富程度不亚于我们的沙县小吃。他还说秘鲁非常美丽，不管是自然还是人文，我说我一定会去到你的国家的。',
+        '以及我的一个好朋友，来自 Colombia。'
+      ]
+    }
+  };
 
-    <div class="lit-card">
-      <span class="lit-icon">🇪🇸</span>
-      <h3>Creación Literaria de España</h3>
-      <p>Reading and writing in Spanish — exploring contemporary Spanish literature, from <em>la Generación del 27</em> to current voices. Part of PKU's Distinguished Foreign Language Talents Program.</p>
-      <div class="lit-status">In progress</div>
-    </div>
+  // ── MOBILE NAV ──
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  function closeNav() {
+    navLinks.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  }
+  navToggle.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(isOpen));
+  });
+  navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', closeNav));
 
-    <div class="lit-card">
-      <span class="lit-icon">📚</span>
-      <h3>Books in Progress</h3>
-      <p>A running log of what I'm reading — behavioral economics, sociology, Chinese contemporary fiction, and the occasional cookbook. Notes, annotations, and the odd half-formed argument.</p>
-      <div class="lit-status">Updated occasionally</div>
-    </div>
+  // ── RESEARCH ACCORDION ──
+  document.querySelectorAll('.rcard-trigger').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const card = btn.closest('.rcard');
+      const isOpen = card.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(isOpen));
+    });
+  });
 
-  </div>
-</section>
+  // ── ESSAY READER MODAL ──
+  const essayModal = document.getElementById('essayModal');
+  const essayScroll = document.getElementById('essayScroll');
+  const essayKicker = document.getElementById('essayKicker');
+  const essayTitle = document.getElementById('essayTitle');
+  const essaySub = document.getElementById('essaySub');
+  const essayImg = document.getElementById('essayImg');
+  const essayBody = document.getElementById('essayBody');
+  const essaySignoff = document.getElementById('essaySignoff');
+  const closeEssayBtn = document.getElementById('closeEssay');
+  const copyEssayLinkBtn = document.getElementById('copyEssayLink');
+  let activeEssayKey = null;
 
-<!-- INTERESTS -->
-<section class="interests-section" id="interests">
-  <div class="sec-label"><span>Beyond Research</span></div>
-  <h2 class="sec-title">Interests</h2>
-  <div class="int-grid">
+  function openEssay(key, pushHash = true) {
+    const data = ESSAYS[key];
+    if (!data) return;
+    activeEssayKey = key;
+    essayKicker.textContent = data.kicker;
+    essayTitle.textContent = data.title;
+    essaySub.textContent = data.subtitle;
+    if (data.img) {
+      essayImg.src = data.img;
+      essayImg.alt = data.imgAlt || '';
+      essayImg.style.display = 'block';
+    } else {
+      essayImg.style.display = 'none';
+    }
+    essayBody.innerHTML = '';
+    data.paragraphs.forEach(text => {
+      const p = document.createElement('p');
+      p.textContent = text;
+      essayBody.appendChild(p);
+    });
+    essaySignoff.textContent = data.signoff || '';
+    essayScroll.scrollTop = 0;
+    essayModal.classList.add('open');
+    document.body.classList.add('modal-open');
+    copyEssayLinkBtn.textContent = 'Copy link';
+    if (pushHash) {
+      history.replaceState(null, '', `#essay-${key}`);
+    }
+    closeEssayBtn.focus();
+  }
 
-    <div class="int-card">
-      <span class="int-icon">🎮</span>
-      <h3>Puzzle Games</h3>
-      <p>A soft spot for games that reward careful observation over reflexes — logic puzzles, escape rooms, narrative mysteries.</p>
-    </div>
+  function closeEssay() {
+    if (!essayModal.classList.contains('open')) return;
+    essayModal.classList.remove('open');
+    document.body.classList.remove('modal-open');
+    if (window.location.hash.startsWith('#essay-')) {
+      history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
+    activeEssayKey = null;
+  }
 
-    <div class="int-card">
-      <span class="int-icon">🎵</span>
-      <h3>Guzheng</h3>
-      <p>Grade 10 certified. Playing since childhood — music as slow thinking and a counterweight to spreadsheets.</p>
-    </div>
+  document.querySelectorAll('[data-open-essay]').forEach(el => {
+    el.addEventListener('click', () => openEssay(el.getAttribute('data-open-essay')));
+  });
+  closeEssayBtn.addEventListener('click', closeEssay);
+  essayModal.addEventListener('click', (e) => {
+    if (e.target === essayModal) closeEssay();
+  });
+  copyEssayLinkBtn.addEventListener('click', async () => {
+    if (!activeEssayKey) return;
+    const shareUrl = `${window.location.origin}${window.location.pathname}#essay-${activeEssayKey}`;
+    try {
+      await navigator.clipboard.writeText(shareUrl);
+    } catch {
+      const ta = document.createElement('textarea');
+      ta.value = shareUrl;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      ta.remove();
+    }
+    copyEssayLinkBtn.textContent = 'Copied!';
+    setTimeout(() => { copyEssayLinkBtn.textContent = 'Copy link'; }, 1600);
+  });
 
-    <div class="int-card">
-      <span class="int-icon">✈️</span>
-      <h3>Travel</h3>
-      <p>Most recently: two weeks of fieldwork in one of Xinjiang's most remote regions. Always looking for the version of a place that doesn't appear in photos.</p>
-    </div>
+  // Open essay automatically if URL hash is #essay-hiking or #essay-latam
+  function checkEssayHash() {
+    const m = window.location.hash.match(/^#essay-(hiking|latam)$/);
+    if (m) openEssay(m[1], false);
+  }
+  window.addEventListener('hashchange', checkEssayHash);
+  checkEssayHash();
 
-    <div class="int-card">
-      <span class="int-icon">🗣️</span>
-      <h3>Debate</h3>
-      <p>Team captain, Guanghua Debate Society. Led the team to 3rd place at "PKU Blade." Competitive debate taught me that most arguments are about hidden assumptions.</p>
-    </div>
+  // ── PHOTO LIGHTBOX ──
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxCap = document.getElementById('lightboxCap');
 
-  </div>
-</section>
+  function openLightbox(src, caption) {
+    lightboxImg.src = src;
+    lightboxImg.alt = caption || '';
+    lightboxCap.textContent = caption || '';
+    lightbox.classList.add('open');
+    document.body.classList.add('modal-open');
+  }
+  function closeLightbox() {
+    if (!lightbox.classList.contains('open')) return;
+    lightbox.classList.remove('open');
+    if (!essayModal.classList.contains('open')) {
+      document.body.classList.remove('modal-open');
+    }
+  }
+  document.querySelectorAll('[data-lightbox]').forEach(el => {
+    el.addEventListener('click', () => {
+      openLightbox(el.getAttribute('data-lightbox'), el.getAttribute('data-caption'));
+    });
+  });
+  lightbox.addEventListener('click', closeLightbox);
 
-<!-- CONTACT -->
-<section class="contact-section" id="contact">
-  <div class="contact-inner">
-    <div>
-      <div class="sec-label"><span>Contact</span></div>
-      <h2 class="sec-title">Get in touch</h2>
-      <p class="contact-desc">I'm always open to conversations about research collaborations, writing, or anything in between. Reach out in English, Chinese, or Spanish.</p>
-      <div class="contact-chips">
-        <div class="chip">
-          <span class="chip-icon">✉️</span>
-          <a href="mailto:ytliu2025@nsd.pku.edu.cn">ytliu2025@nsd.pku.edu.cn</a>
-        </div>
-        <div class="chip">
-          <span class="chip-icon">✉️</span>
-          <a href="mailto:Tongetherwithu@gmail.com">Tongetherwithu@gmail.com</a>
-        </div>
-        <div class="chip">
-          <span class="chip-icon">📞</span>
-          <span>+86 15549506911</span>
-        </div>
-        <div class="chip">
-          <span class="chip-icon">📍</span>
-          <span>National School of Development, Peking University, Beijing</span>
-        </div>
-      </div>
-    </div>
-    <div class="cta-stack">
-      <a href="mailto:ytliu2025@nsd.pku.edu.cn" class="cta-btn cta-filled">✉ Send an email</a>
-      <a href="CV_YutongLiu.pdf" class="cta-btn cta-outline" target="_blank">📄 Download CV</a>
-    </div>
-  </div>
-</section>
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (lightbox.classList.contains('open')) closeLightbox();
+      else if (essayModal.classList.contains('open')) closeEssay();
+      else closeNav();
+    }
+  });
 
-<footer>
-  <div>© 2026 Yutong Liu · Peking University</div>
-  <div><a href="mailto:ytliu2025@nsd.pku.edu.cn">ytliu2025@nsd.pku.edu.cn</a></div>
-</footer>
+  // ── COPY EMAIL BUTTONS ──
+  document.querySelectorAll('.copy-btn').forEach(btn => {
+    btn.addEventListener('click', async () => {
+      const text = btn.getAttribute('data-copy');
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+      }
+      const prev = btn.textContent;
+      btn.textContent = 'Copied';
+      btn.classList.add('copied');
+      setTimeout(() => {
+        btn.textContent = prev;
+        btn.classList.remove('copied');
+      }, 1600);
+    });
+  });
+
+  // ── ACTIVE NAV & SCROLL REVEAL ──
+  const sections = [...document.querySelectorAll('main section[id]')];
+  const navAnchors = [...navLinks.querySelectorAll('a')];
+  if ('IntersectionObserver' in window) {
+    const sectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.getAttribute('id');
+        navAnchors.forEach(a => a.classList.toggle('active', a.getAttribute('href') === `#${id}`));
+      });
+    }, { rootMargin: '-35% 0px -55% 0px' });
+    sections.forEach(sec => sectionObserver.observe(sec));
+
+    const revealItems = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    revealItems.forEach(el => revealObserver.observe(el));
+  } else {
+    document.querySelectorAll('.reveal').forEach(el => el.classList.add('in-view'));
+  }
+</script>
 
 </body>
 </html>
