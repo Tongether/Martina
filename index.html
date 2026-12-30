@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>YUTONG LIU · 刘宇彤 — Zine No. 04</title>
-<meta name="description" content="Yutong Liu (刘宇彤) — Economics undergrad at PKU NSD, dual degree in Spanish. Research, LatAm products, essays, and field notes.">
-<meta property="og:title" content="Yutong Liu · 刘宇彤 — Issue 04">
+<title>Yutong Liu · 刘宇彤</title>
+<meta name="description" content="Yutong Liu (刘宇彤) — Economics undergraduate at Peking University (NSD), dual degree in Spanish. Empirical research, LatAm markets, products, and essays.">
+<meta property="og:title" content="Yutong Liu · 刘宇彤">
 <meta property="og:description" content="Regressing what moves me. Writing what stays.">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23141311'/%3E%3Crect x='4' y='4' width='56' height='56' fill='%23f5f0e6'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-weight='700' font-size='26' fill='%23d4452b'%3EYL%3C/text%3E%3C/svg%3E">
@@ -243,8 +243,8 @@
     max-width: var(--container);
     margin: 0 auto;
     display: grid;
-    grid-template-columns: minmax(0, 1.38fr) minmax(260px, 340px);
-    gap: 48px;
+    grid-template-columns: minmax(0, 1.2fr) minmax(290px, 395px);
+    gap: 52px;
     align-items: center;
   }
   .hero-kicker {
@@ -361,13 +361,14 @@
     position: relative;
     justify-self: end;
     width: 100%;
-    max-width: 318px;
+    max-width: 390px;
     background: var(--paper-card);
     border: 2px solid var(--ink);
     box-shadow: var(--shadow-lg);
-    padding: 12px 12px 16px;
-    transform: rotate(1.6deg);
+    padding: 12px 12px 15px;
+    transform: rotate(1.4deg);
     transition: transform 0.25s ease;
+    cursor: zoom-in;
   }
   .cover-plate:hover {
     transform: rotate(0deg);
@@ -384,16 +385,16 @@
     z-index: 2;
   }
   .cover-photo-box {
-    aspect-ratio: 3 / 4;
+    aspect-ratio: 1 / 1;
     overflow: hidden;
     border: 1.5px solid var(--ink);
-    background: #103258;
+    background: #080808;
   }
   .cover-photo-box img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center 15%;
+    object-position: center 20%;
   }
   .cover-meta {
     margin-top: 10px;
@@ -1317,17 +1318,16 @@
 <nav aria-label="Primary navigation">
   <div class="nav-inner">
     <a href="#top" class="brand">
-      <span class="brand-stamp">NO.04</span>
       <span class="brand-name">Yutong Liu · 刘宇彤</span>
     </a>
     <div class="nav-right">
       <div class="nav-links" id="navLinks">
-        <a href="#now" data-i18n="nav_now">Now</a>
+        <a href="#now" data-i18n="nav_now">Focus</a>
         <a href="#research" data-i18n="nav_research">Research</a>
-        <a href="#building" data-i18n="nav_building">Building</a>
+        <a href="#building" data-i18n="nav_building">Projects</a>
         <a href="#latam" data-i18n="nav_latam">LatAm</a>
-        <a href="#field-notes" data-i18n="nav_field">Field Notes</a>
-        <a href="#interests" data-i18n="nav_interests">Life</a>
+        <a href="#field-notes" data-i18n="nav_field">Essays</a>
+        <a href="#interests" data-i18n="nav_interests">Interests</a>
         <a href="#contact" data-i18n="nav_contact">Contact</a>
       </div>
       <div class="lang-switch" role="group" aria-label="Language switch">
@@ -1348,36 +1348,30 @@
 <!-- ── COVER / HERO ── -->
 <header class="hero" id="top">
   <div class="issue-bar">
-    <span class="issue-pill"><span class="issue-dot"></span> <span data-i18n="issue_tag">ISSUE 04 · DEC 2026</span></span>
     <span data-i18n="issue_route">BEIJING ⇄ SAN DIEGO ⇄ CDMX</span>
     <span>PKU NSD · ECONOMICS × SPANISH</span>
   </div>
   <div class="hero-grid">
     <div>
-      <div class="hero-kicker" data-i18n="hero_kicker">✦ PERSONAL ZINE · RESEARCH &amp; FIELD NOTES</div>
+      <div class="hero-kicker" data-i18n="hero_kicker">PKU NSD · ECONOMICS &amp; SPANISH</div>
       <h1>Yutong<br><span class="accent">Liu</span><span class="cn-sub">刘宇彤</span></h1>
-      <p class="hero-motto" data-i18n-html="hero_motto"><mark>Regressing</mark> what moves me. <mark>Writing</mark> what stays.</p>
-      <p class="hero-status" data-i18n="hero_status">Just back from an exchange at UCSD — studying Spanish, watching Latin American markets, building clickable tools, and chasing questions that refuse to sit quietly inside a spreadsheet.</p>
+      <p class="hero-motto"><mark>Regressing</mark> what moves me. <mark>Writing</mark> what stays.</p>
+      <p class="hero-status" data-i18n="hero_status">Economics undergraduate at Peking University (NSD) with a dual degree in Spanish and exchange experience at UC San Diego. Focused on empirical research, Latin American markets, interactive product prototypes, and nonfiction writing.</p>
       <div class="hero-actions">
-        <a href="#building" class="btn-zine btn-vermilion" data-i18n="cta_building">Play with projects →</a>
-        <a href="#field-notes" class="btn-zine btn-paper" data-i18n="cta_essays">Read full essays</a>
+        <a href="#building" class="btn-zine btn-vermilion" data-i18n="cta_building">View Projects →</a>
+        <a href="#field-notes" class="btn-zine btn-paper" data-i18n="cta_essays">Read Essays</a>
         <a href="CV_YutongLiu_Master_2026.pdf" class="btn-zine btn-yellow" target="_blank" rel="noopener" data-i18n="cta_cv">CV (PDF) ↗</a>
       </div>
     </div>
-    <figure class="cover-plate" data-lightbox="1.jpg" data-caption="Cover Portrait · Yutong Liu (刘宇彤)">
+    <figure class="cover-plate" data-lightbox="assets/cover-hero.jpg" data-caption="Yutong Liu · 刘宇彤">
       <div class="tape" aria-hidden="true"></div>
       <div class="cover-photo-box">
-        <img src="1.jpg" alt="Portrait of Yutong Liu">
+        <img src="assets/cover-hero.jpg" alt="Yutong Liu standing in front of an illuminated red sculpture at night">
       </div>
       <figcaption class="cover-meta">
-        <span><strong>FIG. 00</strong> · BEIJING</span>
+        <span><strong>FIG. 00</strong> · 刘宇彤</span>
         <span>EN / 中文 / ES</span>
       </figcaption>
-      <div class="stamp-badge" aria-hidden="true">
-        <span>OPEN</span>
-        <span>2026</span>
-        <span>ZINE</span>
-      </div>
     </figure>
   </div>
 </header>
@@ -1405,43 +1399,43 @@
     <div class="wrap">
       <div class="sec-header">
         <div>
-          <span class="sec-num">01 / <span data-i18n="sec_now_tag">NOW</span></span>
-          <h2 class="sec-title" data-i18n="sec_now_title">This semester, pinned to the wall</h2>
+          <span class="sec-num">01 / <span data-i18n="sec_now_tag">FOCUS</span></span>
+          <h2 class="sec-title" data-i18n="sec_now_title">Current Focus</h2>
         </div>
-        <p class="sec-lead" data-i18n="sec_now_lead">A living snapshot updated once a semester — no need to wait for a grand redesign to keep the zine breathing.</p>
+        <p class="sec-lead" data-i18n="sec_now_lead">Ongoing directions across research, languages, markets, and writing.</p>
       </div>
       <div class="now-grid">
-        <figure class="fig-card" data-lightbox="assets/ucsd-fallen-star.jpg" data-caption="Fallen Star at UC San Diego — the little blue house perched on Jacobs Hall.">
+        <figure class="fig-card" data-lightbox="assets/ucsd-fallen-star.jpg" data-caption="FIG. 01 · Fallen Star at UC San Diego.">
           <div class="fig-img" style="aspect-ratio:16/10;">
             <img src="assets/ucsd-fallen-star.jpg" alt="Fallen Star sculpture at UC San Diego">
           </div>
           <figcaption class="fig-cap">
             <span class="fig-id">FIG. 01</span>
-            <span data-i18n="fig_ucsd">Fallen Star · UCSD exchange, 2026</span>
+            <span data-i18n="fig_ucsd">Fallen Star · UC San Diego</span>
           </figcaption>
         </figure>
         <div class="now-cards">
           <article class="now-note">
-            <span class="now-tag">NOTE A · 2026</span>
-            <h3 data-i18n="now_1_t">Back from UCSD</h3>
-            <p data-i18n="now_1_p">Fresh off my exchange semester in San Diego, settling back into Beijing and turning coursework and trail notes into lasting projects.</p>
+            <span class="now-tag">01 · EXCHANGE</span>
+            <h3 data-i18n="now_1_t">UCSD Exchange</h3>
+            <p data-i18n="now_1_p">Exchange experience at UC San Diego, translating coursework, cross-cultural observations, and field notes into ongoing projects.</p>
           </article>
           <article class="now-note">
-            <span class="now-tag">NOTE B · ES</span>
+            <span class="now-tag">02 · SPANISH</span>
             <h3 data-i18n="now_2_t">Spanish &amp; DELE B2</h3>
-            <p data-i18n="now_2_p">Pushing Spanish from classroom reading into real life — preparing for DELE B2 while building tools I open every day.</p>
+            <p data-i18n="now_2_p">Preparing for DELE B2 while reading Spanish literature and maintaining scenario-based learning tools.</p>
           </article>
           <article class="now-note">
-            <span class="now-tag">NOTE C · LATAM</span>
-            <h3 data-i18n="now_3_t">Watching LatAm Markets</h3>
-            <p data-i18n="now_3_p">Studying cross-border checkout, OXXO/SPEI/Boleto habits, and logistics friction across Mexico and Brazil.</p>
+            <span class="now-tag">03 · LATAM</span>
+            <h3 data-i18n="now_3_t">Latin American Markets</h3>
+            <p data-i18n="now_3_p">Studying cross-border payments, OXXO/SPEI/Boleto adoption, and fulfillment friction across Mexico and Brazil.</p>
           </article>
           <article class="now-note">
-            <span class="now-tag">NOTE D · SHIP</span>
-            <h3 data-i18n="now_4_t">Writing &amp; Shipping</h3>
-            <p data-i18n="now_4_p">Publishing essays straight on this site while pitching magazines, finishing econ papers, and shipping interactive demos.</p>
+            <span class="now-tag">04 · WORK</span>
+            <h3 data-i18n="now_4_t">Research &amp; Writing</h3>
+            <p data-i18n="now_4_p">Advancing empirical research, developing interactive prototypes, and publishing essays openly here.</p>
           </article>
-          <p class="now-foot" data-i18n="now_foot">Last updated Dec 2026 · Next refresh next semester.</p>
+          <p class="now-foot" data-i18n="now_foot">Updated periodically as projects evolve.</p>
         </div>
       </div>
     </div>
@@ -1453,20 +1447,20 @@
       <div class="sec-header">
         <div>
           <span class="sec-num is-cobalt">02 / <span data-i18n="sec_res_tag">RESEARCH</span></span>
-          <h2 class="sec-title" data-i18n="sec_res_title">Papers, models &amp; fieldwork</h2>
+          <h2 class="sec-title" data-i18n="sec_res_title">Academic Research</h2>
         </div>
-        <p class="sec-lead" data-i18n="sec_res_lead">How people and platforms react to incentives under uncertainty — high-frequency data, causal inference, game theory, and real interviews.</p>
+        <p class="sec-lead" data-i18n="sec_res_lead">Empirical work on how individuals and platforms respond to incentives under uncertainty, combining high-frequency data, causal inference, game theory, and interviews.</p>
       </div>
       <div class="research-grid">
         <div class="research-side">
-          <p data-i18n="res_side">Click any card to expand the story. My recent work bridges labor supply, open-weight AI pricing games, gender economics, and behavioral health.</p>
-          <figure class="fig-card" data-lightbox="assets/speaking-stage.jpg" data-caption="Presenting research on stage — turning regressions into stories people care about.">
+          <p data-i18n="res_side">Select any item to view details. Research themes span labor supply, open-weight AI pricing games, gender economics, and behavioral health.</p>
+          <figure class="fig-card" data-lightbox="assets/speaking-stage.jpg" data-caption="FIG. 02 · Presenting research in Beijing.">
             <div class="fig-img" style="aspect-ratio:3/2;">
               <img src="assets/speaking-stage.jpg" alt="Yutong Liu presenting on stage" style="object-position:center 15%;">
             </div>
             <figcaption class="fig-cap">
               <span class="fig-id">FIG. 02</span>
-              <span data-i18n="fig_stage">Presenting on stage · Beijing</span>
+              <span data-i18n="fig_stage">Presentation · Beijing</span>
             </figcaption>
           </figure>
         </div>
@@ -1504,14 +1498,14 @@
             <button type="button" class="rcard-btn" aria-expanded="false">
               <div>
                 <div class="rcard-meta">
-                  <span class="tag-chip is-grn" data-i18n="r3_tag">New · Fall 2026</span>
+                  <span class="tag-chip is-grn" data-i18n="r3_tag">New</span>
                   <span class="rcard-sub" data-i18n="r3_sub">Prof. Esfahani’s Gender Economics Course · UCSD</span>
                 </div>
                 <h3 data-i18n="r3_title">Gender Economics Term Paper</h3>
               </div>
               <span class="rcard-plus" aria-hidden="true">+</span>
             </button>
-            <div class="rcard-panel"><div class="rcard-inner"><div class="rcard-body" data-i18n="r3_body">A term paper for Prof. Esfahani’s Gender Economics course extending my labor-supply research thread — examining how gender intersects with incentives, constraints, and everyday choices.</div></div></div>
+            <div class="rcard-panel"><div class="rcard-inner"><div class="rcard-body" data-i18n="r3_body">A term paper for Prof. Esfahani’s Gender Economics course extending the labor-supply research thread — examining how gender intersects with incentives, constraints, and everyday choices.</div></div></div>
           </article>
 
           <article class="rcard">
@@ -1551,10 +1545,10 @@
     <div class="wrap">
       <div class="sec-header">
         <div>
-          <span class="sec-num is-vermilion">03 / <span data-i18n="sec_bld_tag">BUILDING</span></span>
-          <h2 class="sec-title" data-i18n="sec_bld_title">Clickable things I shipped</h2>
+          <span class="sec-num is-vermilion">03 / <span data-i18n="sec_bld_tag">PROJECTS</span></span>
+          <h2 class="sec-title" data-i18n="sec_bld_title">Selected Projects</h2>
         </div>
-        <p class="sec-lead" data-i18n="sec_bld_lead">No fluff, no half-baked scraps — four real interactive products, maps, and simulations you can open right now.</p>
+        <p class="sec-lead" data-i18n="sec_bld_lead">Four interactive prototypes, data maps, and simulation tools available to explore directly.</p>
       </div>
 
       <div class="build-grid">
@@ -1566,10 +1560,10 @@
           </div>
           <h3>拉美結賬通 LatAm Checkout Go</h3>
           <div class="bcard-sub" data-i18n="b1_sub">Checkout &amp; payment assistant for new sellers on Mercado Libre Mexico</div>
-          <div class="bcard-kicker" data-i18n="k_what">What I made</div>
-          <p data-i18n="b1_what">An interactive payment-configuration helper estimating a 68% card-only coverage gap via Worldpay/Mercado Pago, recommending OXXO/SPEI mixes, with a 4-category fee calculator, 3 Spanish fallback templates, and a 6-step OXXO guide.</p>
-          <div class="bcard-kicker" data-i18n="k_why">Why I made it</div>
-          <p data-i18n="b1_why">Reading market memos only gets you halfway. Building the checkout assistant makes Latin American payment friction concrete — while clearly separating coverage gaps from real checkout churn.</p>
+          <div class="bcard-kicker" data-i18n="k_what">Overview</div>
+          <p data-i18n="b1_what">An interactive payment-configuration assistant estimating a 68% card-only coverage gap via Worldpay/Mercado Pago, recommending OXXO/SPEI mixes, with a 4-category fee calculator, 3 Spanish fallback templates, and a 6-step OXXO guide.</p>
+          <div class="bcard-kicker" data-i18n="k_why">Motivation</div>
+          <p data-i18n="b1_why">Translating regional market analysis into a usable product flow helps pinpoint where payment friction occurs, while clearly separating coverage gaps from observed checkout churn.</p>
           <div class="bcard-actions">
             <a class="proj-btn" href="https://tongether.github.io/latam-checkout-go/" target="_blank" rel="noopener" data-i18n="b1_cta">Open live app ↗</a>
           </div>
@@ -1584,10 +1578,10 @@
           </div>
           <h3>espanol-scenario-learn</h3>
           <div class="bcard-sub" data-i18n="b2_sub">Español Vivo — Speak Spanish from real-life scenes (for Chinese learners)</div>
-          <div class="bcard-kicker" data-i18n="k_what">What I made</div>
+          <div class="bcard-kicker" data-i18n="k_what">Overview</div>
           <p data-i18n="b2_what">A scenario-based Spanish web app (12 scenes, 72+ dialogues, v1.5) powered by Web Speech API &amp; LibreTranslate API, built alongside Práctica de Escritura typing drills. 26 GitHub Stars, 5,000+ views, 150+ likes.</p>
-          <div class="bcard-kicker" data-i18n="k_why">Why I made it</div>
-          <p data-i18n="b2_why">Generic flashcard apps felt disconnected from how people actually talk. I built the lighter, scene-first Spanish tool I wanted to open every day while preparing for DELE B2.</p>
+          <div class="bcard-kicker" data-i18n="k_why">Motivation</div>
+          <p data-i18n="b2_why">Designed to bridge textbook grammar and everyday spoken Spanish through concise, realistic dialogue scenarios.</p>
           <div class="bcard-actions">
             <a class="proj-btn" href="https://tongether.github.io/espanol-scenario-learn/" target="_blank" rel="noopener" data-i18n="b2_cta">Open Español Vivo ↗</a>
             <a class="proj-btn is-alt" href="https://github.com/Tongether/espanol-scenario-learn" target="_blank" rel="noopener">GitHub ↗</a>
@@ -1603,10 +1597,10 @@
           </div>
           <h3 data-i18n="b3_title">Token Ecosystem Game Sandbox</h3>
           <div class="bcard-sub" data-i18n="b3_sub">First-party vs. third-party multi-agent simulation (开放生态多智能体博弈沙盘)</div>
-          <div class="bcard-kicker" data-i18n="k_what">What I made</div>
+          <div class="bcard-kicker" data-i18n="k_what">Overview</div>
           <p data-i18n="b3_what">An interactive HTML sandbox backed by Python (N=30 Monte Carlo) and a SymPy-verified 3-stage SPNE game — calibrated on OpenRouter Pulse (3,304 windows), Qwen 27B, Zhipu 2026H1 (9.5%), and COSPA (336 tasks). Toggle regimes S1–S4, openness, subsidies, τ, and revenue sharing.</p>
-          <div class="bcard-kicker" data-i18n="k_why">Why I made it</div>
-          <p data-i18n="b3_why">Traffic doesn't automatically become lab profit. Built for PKU’s 35th Challenge Cup (“AI+”) so anyone can test Open-Core layering and subsidy rules directly.</p>
+          <div class="bcard-kicker" data-i18n="k_why">Motivation</div>
+          <p data-i18n="b3_why">Built alongside the PKU 35th Challenge Cup (“AI+”) paper so readers can interactively test Open-Core layering, subsidy mechanisms, and revenue sharing.</p>
           <div class="bcard-actions">
             <a class="proj-btn" href="projects/token-sandbox.html" target="_blank" rel="noopener" data-i18n="b3_cta">Open sandbox ↗</a>
             <button type="button" class="proj-btn is-alt" data-preview-src="projects/token-sandbox.html" data-preview-target="embedToken" data-preview-title="Token Ecosystem Game Sandbox" data-i18n="btn_preview">Preview inline</button>
@@ -1622,11 +1616,11 @@
             <span class="tag-chip is-grn" data-i18n="b4_badge">Interactive Map</span>
           </div>
           <h3>Brasil E-Commerce Atlas</h3>
-          <div class="bcard-sub" data-i18n="b4_sub">99,441 real Olist orders · 27 Brazilian states · RJ 2018 forensic case</div>
-          <div class="bcard-kicker" data-i18n="k_what">What I made</div>
-          <p data-i18n="b4_what">A trilingual (中文/ES/EN) SVG map built from 7 SQLite SQL scripts — exploring categories, Boleto cash share, credit-card installments, interstate flows, and Rio’s Feb–Mar 2018 bad-review spike (10.4% → 36.2%, >3d lag = 71.6%).</p>
-          <div class="bcard-kicker" data-i18n="k_why">Why I made it</div>
-          <p data-i18n="b4_why">Pairs directly with LatAm Checkout Go: order-level logistics and installment data make Latin American e-commerce friction measurable down to the state.</p>
+          <div class="bcard-sub" data-i18n="b4_sub">99,441 real Olist orders · 27 Brazilian states · RJ 2018 case study</div>
+          <div class="bcard-kicker" data-i18n="k_what">Overview</div>
+          <p data-i18n="b4_what">A trilingual (中文/ES/EN) SVG map built from 7 SQLite SQL scripts — exploring categories, Boleto cash share, credit-card installments, interstate flows, and Rio’s Feb–Mar 2018 bad-review spike (10.4% → 36.2%, &gt;3d lag = 71.6%).</p>
+          <div class="bcard-kicker" data-i18n="k_why">Motivation</div>
+          <p data-i18n="b4_why">Complements LatAm Checkout Go by grounding regional payment and fulfillment friction in state-level order data.</p>
           <div class="bcard-actions">
             <a class="proj-btn" href="projects/olist-brazil-atlas/index.html" target="_blank" rel="noopener" data-i18n="b4_cta">Open map ↗</a>
             <button type="button" class="proj-btn is-alt" data-preview-src="projects/olist-brazil-atlas/index.html" data-preview-target="embedOlist" data-preview-title="Brasil E-Commerce Atlas" data-i18n="btn_preview">Preview inline</button>
@@ -1645,22 +1639,22 @@
       <div class="sec-header">
         <div>
           <span class="sec-num is-vermilion">04 / LATAM &amp; ESPAÑOL</span>
-          <h2 class="sec-title" data-i18n="sec_latam_title">Looking south, reading in Spanish</h2>
+          <h2 class="sec-title" data-i18n="sec_latam_title">Latin America &amp; Spanish</h2>
         </div>
-        <p class="sec-lead" data-i18n="sec_latam_lead">Economics models a market from afar. Mexico City, DELE prep, and a Peruvian Uber driver remind you that markets live in streets, language, and chifa.</p>
+        <p class="sec-lead" data-i18n="sec_latam_lead">Economics models markets from a distance; fieldwork in Mexico City, Spanish literature, and local conversations provide the ground truth.</p>
       </div>
 
       <article class="spread">
-        <div class="spread-media" data-lightbox="assets/mexico-teotihuacan.jpg" data-caption="FIG. 03 · Teotihuacán, Mexico — visited right after cramming Maya &amp; Aztec history on YouTube.">
+        <div class="spread-media" data-lightbox="assets/mexico-teotihuacan.jpg" data-caption="FIG. 03 · Teotihuacán, Mexico.">
           <img src="assets/mexico-teotihuacan.jpg" alt="Teotihuacán ruins in Mexico">
           <span class="media-stamp">FIG. 03 · TEOTIHUACÁN, MX</span>
         </div>
         <div class="spread-body">
-          <div class="spread-kicker" data-i18n="es_latam_kicker">FULL ESSAY · 全文直读</div>
+          <div class="spread-kicker" data-i18n="es_latam_kicker">ESSAY</div>
           <h3>关于拉美</h3>
           <div class="spread-sub">CDMX · dualidad · chifa · Spanish accents</div>
           <p class="spread-excerpt">“我其实一直想看《拉丁美洲：被割开的咽喉》，到现在也没有看真是惭愧。去 CDMX 人类学博物馆的前一天晚上还在油管上倍速地看着补课视频……第二天醒来果然全都忘记了。”</p>
-          <button type="button" class="btn-zine btn-vermilion" data-open-essay="latam" data-i18n="btn_read_essay">Read full essay →</button>
+          <button type="button" class="btn-zine btn-vermilion" data-open-essay="latam" data-i18n="btn_read_essay">Read Essay →</button>
         </div>
       </article>
 
@@ -1668,12 +1662,12 @@
         <article class="mini-card">
           <span class="kicker">01 · FIELD / 实地</span>
           <h3 data-i18n="l1_t">Mexico Fieldwork</h3>
-          <p data-i18n="l1_p">Solo travel and street-level observations in Mexico — seeing how everyday commerce, OXXO cash payments, and local trust diverge from slide-deck narratives.</p>
+          <p data-i18n="l1_p">Independent travel and field observations in Mexico, noting how everyday commerce, OXXO cash payments, and local trust diverge from desk research.</p>
         </article>
         <article class="mini-card">
           <span class="kicker">02 · EXAM / 备考</span>
-          <h3 data-i18n="l2_t">DELE B2 in Progress</h3>
-          <p data-i18n="l2_p">Currently A2–B1 and pushing steadily toward DELE B2 — moving from textbook grammar to catching real accents, news, and conversations.</p>
+          <h3 data-i18n="l2_t">DELE B2 Preparation</h3>
+          <p data-i18n="l2_p">Currently at A2–B1 and preparing for DELE B2, progressing from classroom reading toward regional accents, news, and professional fluency.</p>
         </article>
         <article class="mini-card">
           <span class="kicker">03 · READING / 阅读</span>
@@ -1689,15 +1683,15 @@
     <div class="wrap">
       <div class="sec-header">
         <div>
-          <span class="sec-num is-cobalt">05 / <span data-i18n="sec_fld_tag">FIELD NOTES</span></span>
-          <h2 class="sec-title" data-i18n="sec_fld_title">Trails, essays &amp; reading</h2>
+          <span class="sec-num is-cobalt">05 / <span data-i18n="sec_fld_tag">ESSAYS</span></span>
+          <h2 class="sec-title" data-i18n="sec_fld_title">Essays &amp; Field Notes</h2>
         </div>
-        <p class="sec-lead" data-i18n="sec_fld_lead">Why wait for a magazine masthead? Submissions go out, full essays live right here so you can read how I actually write today.</p>
+        <p class="sec-lead" data-i18n="sec_fld_lead">Long-form essays and reading notes, published directly in full.</p>
       </div>
 
       <article class="spread is-cobalt">
         <div class="trail-duo">
-          <div class="trail-shot" data-lightbox="assets/trail-slot-canyon.jpg" data-caption="FIG. 04 · On the trail — pausing inside a sandstone slot canyon, 2026.">
+          <div class="trail-shot" data-lightbox="assets/trail-slot-canyon.jpg" data-caption="FIG. 04 · On the trail — inside a sandstone slot canyon.">
             <img src="assets/trail-slot-canyon.jpg" alt="Yutong Liu inside a red sandstone slot canyon">
             <span class="media-stamp">FIG. 04 · TRAIL</span>
           </div>
@@ -1707,11 +1701,11 @@
           </div>
         </div>
         <div class="spread-body">
-          <div class="spread-kicker" data-i18n="es_hike_kicker">FULL ESSAY · 全文直读</div>
+          <div class="spread-kicker" data-i18n="es_hike_kicker">ESSAY</div>
           <h3>关于徒步</h3>
           <div class="spread-sub">Arc’teryx · PrimaLoft · La Jolla · Urbanization</div>
           <p class="spread-excerpt">“好吧，我必须承认，我不愿意称之为徒步，hiking 会是一个更好的替代。可能因为‘徒’这个字在中文里没有给我留下什么好的印象……而‘我要去徒步’就更接近于苦行僧的自我修炼。”</p>
-          <button type="button" class="btn-zine btn-cobalt" data-open-essay="hiking" data-i18n="btn_read_essay">Read full essay →</button>
+          <button type="button" class="btn-zine btn-cobalt" data-open-essay="hiking" data-i18n="btn_read_essay">Read Essay →</button>
         </div>
       </article>
 
@@ -1719,39 +1713,39 @@
         <article class="mini-card is-cobalt">
           <span class="kicker">SAN DIEGO</span>
           <h3>San Diego Hiking Club</h3>
-          <p data-i18n="t1_p">Weekend loops, unfamiliar company, and learning a coastal city by its ridgelines during my exchange at UCSD.</p>
+          <p data-i18n="t1_p">Weekend trails and community hikes during the exchange term in San Diego.</p>
         </article>
         <article class="mini-card is-cobalt">
           <span class="kicker">FAVORITE CLIMB</span>
           <h3>Cowles Mountain</h3>
-          <p data-i18n="t2_p">Switchbacks, dry brush, and sweeping morning views over San Diego — the climb that kept pulling me back between classes.</p>
+          <p data-i18n="t2_p">Switchbacks and morning ridge views above San Diego — a frequent trail between classes.</p>
         </article>
         <article class="mini-card is-cobalt">
           <span class="kicker">PORTFOLIO</span>
-          <h3 data-i18n="t3_t">Published Openly</h3>
-          <p data-i18n="t3_p">Magazine pitches continue in the background while finished drafts live right here as a living writing portfolio.</p>
+          <h3 data-i18n="t3_t">Open Archive</h3>
+          <p data-i18n="t3_p">Completed essays are published directly here in full alongside ongoing magazine submissions.</p>
         </article>
       </div>
 
       <div class="ledger">
         <div class="ledger-head">
-          <span data-i18n="led_head">CONTENTS · ESSAYS &amp; READING LOG</span>
+          <span data-i18n="led_head">INDEX · ESSAYS &amp; READING LOG</span>
           <span>INDEX</span>
         </div>
         <div class="ledger-row">
           <div class="ledger-title">关于徒步</div>
-          <div class="ledger-desc" data-i18n="led_1">Why I prefer “hiking”, Arc’teryx’s fossils, PrimaLoft, La Jolla, and loving urbanization anyway.</div>
+          <div class="ledger-desc" data-i18n="led_1">Reflections on outdoor branding, Arc’teryx, PrimaLoft, La Jolla, and urban life.</div>
           <button type="button" class="proj-btn" data-open-essay="hiking" data-i18n="btn_read_short">Read →</button>
         </div>
         <div class="ledger-row">
           <div class="ledger-title">关于拉美</div>
-          <div class="ledger-desc" data-i18n="led_2">Cramming for the CDMX museum, dualidad, Spanish accents, and a Peruvian Uber driver’s chifa.</div>
+          <div class="ledger-desc" data-i18n="led_2">Notes from CDMX, dualidad, Spanish accents, and Peruvian chifa.</div>
           <button type="button" class="proj-btn" style="background:var(--vermilion);" data-open-essay="latam" data-i18n="btn_read_short">Read →</button>
         </div>
         <div class="ledger-row">
-          <div class="ledger-title" data-i18n="led_3_t">Books in Progress</div>
-          <div class="ledger-desc" data-i18n="led_3">Behavioral economics, sociology, Chinese &amp; Spanish fiction — plus Open Veins of Latin America glaring from the shelf.</div>
-          <span class="tag-chip" data-i18n="led_3_b">Occasional</span>
+          <div class="ledger-title" data-i18n="led_3_t">Reading Log</div>
+          <div class="ledger-desc" data-i18n="led_3">Behavioral economics, sociology, contemporary Chinese &amp; Spanish fiction, and Latin American history.</div>
+          <span class="tag-chip" data-i18n="led_3_b">Ongoing</span>
         </div>
       </div>
     </div>
@@ -1762,31 +1756,31 @@
     <div class="wrap">
       <div class="sec-header">
         <div>
-          <span class="sec-num is-forest">06 / <span data-i18n="sec_int_tag">OFF THE CLOCK</span></span>
-          <h2 class="sec-title" data-i18n="sec_int_title">Things that keep me human</h2>
+          <span class="sec-num is-forest">06 / <span data-i18n="sec_int_tag">INTERESTS</span></span>
+          <h2 class="sec-title" data-i18n="sec_int_title">Interests</h2>
         </div>
-        <p class="sec-lead" data-i18n="sec_int_lead">Beyond regressions, pitch decks, and payment flows.</p>
+        <p class="sec-lead" data-i18n="sec_int_lead">Activities outside research, strategy, and product work.</p>
       </div>
       <div class="int-grid">
         <article class="int-card">
           <span class="int-stamp">100+ HRS</span>
           <h3 data-i18n="i1_t">Breath of the Wild</h3>
-          <p data-i18n="i1_p">100+ hours wandering Hyrule (旷野之息) — climbing every cliff I shouldn’t, ignoring the main quest for shrines, treating open worlds like fieldwork.</p>
+          <p data-i18n="i1_p">100+ hours exploring Hyrule — drawn to open-world discovery, shrine puzzles, and unscripted paths.</p>
         </article>
         <article class="int-card">
           <span class="int-stamp">GRADE 10</span>
           <h3 data-i18n="i2_t">Guzheng</h3>
-          <p data-i18n="i2_p">Playing since childhood. Music as slow thinking and a quiet counterweight to spreadsheets.</p>
+          <p data-i18n="i2_p">Grade 10 certified. Practiced since childhood as a focused counterbalance to analytical work.</p>
         </article>
         <article class="int-card">
           <span class="int-stamp">MX · SD</span>
           <h3 data-i18n="i3_t">Travel</h3>
-          <p data-i18n="i3_p">Most recently: Mexico and San Diego. Always looking for the version of a place that doesn’t appear on postcards.</p>
+          <p data-i18n="i3_p">Recent destinations include Mexico and San Diego, focusing on everyday local life beyond tourist highlights.</p>
         </article>
         <article class="int-card">
           <span class="int-stamp">3RD PLACE</span>
           <h3 data-i18n="i4_t">Debate</h3>
-          <p data-i18n="i4_p">Captain, Guanghua Debate Society (3rd at “PKU Blade”). Taught me that most arguments hide unstated assumptions.</p>
+          <p data-i18n="i4_p">Team captain, Guanghua Debate Society (3rd place, “PKU Blade”). Focus on argument structure and hidden assumptions.</p>
         </article>
       </div>
     </div>
@@ -1797,8 +1791,8 @@
     <div class="wrap contact-grid">
       <div>
         <span class="sec-num">07 / <span data-i18n="sec_con_tag">CONTACT</span></span>
-        <h2 class="sec-title" data-i18n="sec_con_title">Say hello in EN / 中文 / ES</h2>
-        <p class="sec-lead" style="margin-top:12px;margin-bottom:18px;" data-i18n="sec_con_lead">Open to chats about economics research, product strategy, Latin American markets, essays, or a good trail.</p>
+        <h2 class="sec-title" data-i18n="sec_con_title">Contact</h2>
+        <p class="sec-lead" style="margin-top:12px;margin-bottom:18px;" data-i18n="sec_con_lead">Open to conversations on economics research, product strategy, Latin American markets, and writing in English, Chinese, or Spanish.</p>
         <div class="chip-list">
           <div class="chip">
             <a href="mailto:ytliu2025@nsd.pku.edu.cn">ytliu2025@nsd.pku.edu.cn</a>
@@ -1814,10 +1808,10 @@
         </div>
       </div>
       <div class="cta-stack">
-        <a href="mailto:ytliu2025@nsd.pku.edu.cn" class="btn-zine btn-yellow" data-i18n="cta_email">Send an email →</a>
+        <a href="mailto:ytliu2025@nsd.pku.edu.cn" class="btn-zine btn-yellow" data-i18n="cta_email">Send an Email →</a>
         <a href="CV_YutongLiu_Master_2026.pdf" class="btn-zine btn-paper" target="_blank" rel="noopener" data-i18n="cta_cv_full">Download Master CV (PDF) ↗</a>
         <a href="https://github.com/Tongether" class="btn-zine btn-cobalt" target="_blank" rel="noopener">GitHub @Tongether ↗</a>
-        <p class="cta-note" data-i18n="con_note">Email is the best way to reach me — no phone number listed publicly.</p>
+        <p class="cta-note" data-i18n="con_note">Please reach out by email. Phone number is omitted on public pages.</p>
       </div>
     </div>
   </section>
@@ -1825,8 +1819,8 @@
 
 <footer>
   <div class="footer-inner">
-    <span>© 2026 Yutong Liu · 刘宇彤 · PKU NSD</span>
-    <span><a href="https://tongether.github.io/Martina/">ISSUE 04</a> · <a href="mailto:ytliu2025@nsd.pku.edu.cn">ytliu2025@nsd.pku.edu.cn</a></span>
+    <span>© Yutong Liu · 刘宇彤 · Peking University</span>
+    <span><a href="mailto:ytliu2025@nsd.pku.edu.cn">ytliu2025@nsd.pku.edu.cn</a></span>
   </div>
 </footer>
 
@@ -1862,164 +1856,160 @@
   // ── BILINGUAL DICTIONARY (EN / 中文) ──
   const I18N = {
     en: {
-      nav_now: 'Now', nav_research: 'Research', nav_building: 'Building', nav_latam: 'LatAm',
-      nav_field: 'Field Notes', nav_interests: 'Life', nav_contact: 'Contact',
-      issue_tag: 'ISSUE 04 · DEC 2026',
+      nav_now: 'Focus', nav_research: 'Research', nav_building: 'Projects', nav_latam: 'LatAm',
+      nav_field: 'Essays', nav_interests: 'Interests', nav_contact: 'Contact',
       issue_route: 'BEIJING ⇄ SAN DIEGO ⇄ CDMX',
-      hero_kicker: '✦ PERSONAL ZINE · RESEARCH & FIELD NOTES',
-      hero_motto: '<mark>Regressing</mark> what moves me. <mark>Writing</mark> what stays.',
-      hero_status: 'Just back from an exchange at UCSD — studying Spanish, watching Latin American markets, building clickable tools, and chasing questions that refuse to sit quietly inside a spreadsheet.',
-      cta_building: 'Play with projects →', cta_essays: 'Read full essays', cta_cv: 'CV (PDF) ↗',
-      sec_now_tag: 'NOW', sec_now_title: 'This semester, pinned to the wall',
-      sec_now_lead: 'A living snapshot updated once a semester — no need to wait for a grand redesign to keep the zine breathing.',
-      fig_ucsd: 'Fallen Star · UCSD exchange, 2026',
-      now_1_t: 'Back from UCSD', now_1_p: 'Fresh off my exchange semester in San Diego, settling back into Beijing and turning coursework and trail notes into lasting projects.',
-      now_2_t: 'Spanish & DELE B2', now_2_p: 'Pushing Spanish from classroom reading into real life — preparing for DELE B2 while building tools I open every day.',
-      now_3_t: 'Watching LatAm Markets', now_3_p: 'Studying cross-border checkout, OXXO/SPEI/Boleto habits, and logistics friction across Mexico and Brazil.',
-      now_4_t: 'Writing & Shipping', now_4_p: 'Publishing essays straight on this site while pitching magazines, finishing econ papers, and shipping interactive demos.',
-      now_foot: 'Last updated Dec 2026 · Next refresh next semester.',
-      sec_res_tag: 'RESEARCH', sec_res_title: 'Papers, models & fieldwork',
-      sec_res_lead: 'How people and platforms react to incentives under uncertainty — high-frequency data, causal inference, game theory, and real interviews.',
-      res_side: 'Click any card to expand the story. My recent work bridges labor supply, open-weight AI pricing games, gender economics, and behavioral health.',
-      fig_stage: 'Presenting on stage · Beijing',
+      hero_kicker: 'PKU NSD · ECONOMICS & SPANISH',
+      hero_status: 'Economics undergraduate at Peking University (NSD) with a dual degree in Spanish and exchange experience at UC San Diego. Focused on empirical research, Latin American markets, interactive product prototypes, and nonfiction writing.',
+      cta_building: 'View Projects →', cta_essays: 'Read Essays', cta_cv: 'CV (PDF) ↗',
+      sec_now_tag: 'FOCUS', sec_now_title: 'Current Focus',
+      sec_now_lead: 'Ongoing directions across research, languages, markets, and writing.',
+      fig_ucsd: 'Fallen Star · UC San Diego',
+      now_1_t: 'UCSD Exchange', now_1_p: 'Exchange experience at UC San Diego, translating coursework, cross-cultural observations, and field notes into ongoing projects.',
+      now_2_t: 'Spanish & DELE B2', now_2_p: 'Preparing for DELE B2 while reading Spanish literature and maintaining scenario-based learning tools.',
+      now_3_t: 'Latin American Markets', now_3_p: 'Studying cross-border payments, OXXO/SPEI/Boleto adoption, and fulfillment friction across Mexico and Brazil.',
+      now_4_t: 'Research & Writing', now_4_p: 'Advancing empirical research, developing interactive prototypes, and publishing essays openly here.',
+      now_foot: 'Updated periodically as projects evolve.',
+      sec_res_tag: 'RESEARCH', sec_res_title: 'Academic Research',
+      sec_res_lead: 'Empirical work on how individuals and platforms respond to incentives under uncertainty, combining high-frequency data, causal inference, game theory, and interviews.',
+      res_side: 'Select any item to view details. Research themes span labor supply, open-weight AI pricing games, gender economics, and behavioral health.',
+      fig_stage: 'Presentation · Beijing',
       r1_tag: 'Completed', r1_sub: 'Working Paper · Prof. Zhang Dandan', r1_title: 'Do Delivery Riders Slow Down on Polluted Days?',
       r1_body: 'Cleaned ~100,000 food-delivery orders in Stata using thermal inversion as an instrumental variable (IV) for PM2.5 — finding that order-to-delivery time actually shortened on polluted days. Ran fixed-effects robustness checks to separate per-order delivery efficiency from aggregate rider labor supply and clarify metric boundaries (2-person team). <strong>Working paper completed.</strong>',
       r2_tag: '2nd National Prize', r2_sub: 'Tsinghua SEM × Guolian Minsheng · PKU 35th Challenge Cup “AI+”', r2_title: 'How Do Open Weights Reshape Token Value Return?',
       r2_body: 'Pairs a SymPy-verified 3-stage SPNE game with OpenRouter Pulse (50 models, 3,304 windows), Hugging Face HF40, Zhipu/MiniMax/Kimi disclosures, and COSPA (336 coding tasks), plus an N=30 multi-agent sandbox. China group held 72.3% Token volume vs. 47.6% list-price spend; Zhipu API gross profit covers 9.5% of R&amp;D; coordinated governance (S4) lifts recovery to 23.0% and doubles dual-backup coverage to 52.1%. <a href="projects/token-sandbox.html" target="_blank" rel="noopener">Sandbox ↗</a> · <a href="projects/token-value-return-paper.docx" download>Paper (.docx) ↓</a>',
-      r3_tag: 'New · Fall 2026', r3_sub: 'Prof. Esfahani’s Gender Economics Course · UCSD', r3_title: 'Gender Economics Term Paper',
-      r3_body: 'A term paper for Prof. Esfahani’s Gender Economics course extending my labor-supply research thread — examining how gender intersects with incentives, constraints, and everyday choices.',
+      r3_tag: 'New', r3_sub: 'Prof. Esfahani’s Gender Economics Course · UCSD', r3_title: 'Gender Economics Term Paper',
+      r3_body: 'A term paper for Prof. Esfahani’s Gender Economics course extending the labor-supply research thread — examining how gender intersects with incentives, constraints, and everyday choices.',
       r4_tag: 'Completed', r4_sub: 'Mixed-methods · Oct 2025 – Mar 2026', r4_title: 'Behavioral Economics of Preventive Health Consumption',
       r4_body: 'Combines quantitative survey analysis with qualitative interviews to examine whether supplements, check-ups, and wellness spending reflect rational investment or anxiety-driven behavior. Submitted to university competition; preparing for journal submission.',
       r5_tag: 'Completed', r5_sub: 'PKU Retired Faculty · Mixed-methods', r5_title: 'Digital Aging & Well-being Among Retired University Faculty',
       r5_body: 'Designed surveys and semi-structured interviews grounded in aging and social support frameworks to identify determinants of technology adoption and perceived well-being among retired PKU faculty. Manuscript completed.',
-      sec_bld_tag: 'BUILDING', sec_bld_title: 'Clickable things I shipped',
-      sec_bld_lead: 'No fluff, no half-baked scraps — four real interactive products, maps, and simulations you can open right now.',
-      k_what: 'What I made', k_why: 'Why I made it', btn_preview: 'Preview inline',
+      sec_bld_tag: 'PROJECTS', sec_bld_title: 'Selected Projects',
+      sec_bld_lead: 'Four interactive prototypes, data maps, and simulation tools available to explore directly.',
+      k_what: 'Overview', k_why: 'Motivation', btn_preview: 'Preview inline',
       b1_badge: 'Live App', b1_sub: 'Checkout & payment assistant for new sellers on Mercado Libre Mexico',
-      b1_what: 'An interactive payment-configuration helper estimating a 68% card-only coverage gap via Worldpay/Mercado Pago, recommending OXXO/SPEI mixes, with a 4-category fee calculator, 3 Spanish fallback templates, and a 6-step OXXO guide.',
-      b1_why: 'Reading market memos only gets you halfway. Building the checkout assistant makes Latin American payment friction concrete — while clearly separating coverage gaps from real checkout churn.',
+      b1_what: 'An interactive payment-configuration assistant estimating a 68% card-only coverage gap via Worldpay/Mercado Pago, recommending OXXO/SPEI mixes, with a 4-category fee calculator, 3 Spanish fallback templates, and a 6-step OXXO guide.',
+      b1_why: 'Translating regional market analysis into a usable product flow helps pinpoint where payment friction occurs, while clearly separating coverage gaps from observed checkout churn.',
       b1_cta: 'Open live app ↗',
       b2_badge: 'Live Tool', b2_sub: 'Español Vivo — Speak Spanish from real-life scenes (for Chinese learners)',
       b2_what: 'A scenario-based Spanish web app (12 scenes, 72+ dialogues, v1.5) powered by Web Speech API & LibreTranslate API, built alongside Práctica de Escritura typing drills. 26 GitHub Stars, 5,000+ views, 150+ likes.',
-      b2_why: 'Generic flashcard apps felt disconnected from how people actually talk. I built the lighter, scene-first Spanish tool I wanted to open every day while preparing for DELE B2.',
+      b2_why: 'Designed to bridge textbook grammar and everyday spoken Spanish through concise, realistic dialogue scenarios.',
       b2_cta: 'Open Español Vivo ↗',
       b3_badge: 'Offline Sandbox', b3_title: 'Token Ecosystem Game Sandbox',
       b3_sub: 'First-party vs. third-party multi-agent simulation (开放生态多智能体博弈沙盘)',
       b3_what: 'An interactive HTML sandbox backed by Python (N=30 Monte Carlo) and a SymPy-verified 3-stage SPNE game — calibrated on OpenRouter Pulse (3,304 windows), Qwen 27B, Zhipu 2026H1 (9.5%), and COSPA (336 tasks). Toggle regimes S1–S4, openness, subsidies, τ, and revenue sharing.',
-      b3_why: 'Traffic doesn’t automatically become lab profit. Built for PKU’s 35th Challenge Cup (“AI+”) so anyone can test Open-Core layering and subsidy rules directly.',
+      b3_why: 'Built alongside the PKU 35th Challenge Cup (“AI+”) paper so readers can interactively test Open-Core layering, subsidy mechanisms, and revenue sharing.',
       b3_cta: 'Open sandbox ↗', b3_paper: 'Paper (.docx) ↓',
-      b4_badge: 'Interactive Map', b4_sub: '99,441 real Olist orders · 27 Brazilian states · RJ 2018 forensic case',
+      b4_badge: 'Interactive Map', b4_sub: '99,441 real Olist orders · 27 Brazilian states · RJ 2018 case study',
       b4_what: 'A trilingual (中文/ES/EN) SVG map built from 7 SQLite SQL scripts — exploring categories, Boleto cash share, credit-card installments, interstate flows, and Rio’s Feb–Mar 2018 bad-review spike (10.4% → 36.2%, >3d lag = 71.6%).',
-      b4_why: 'Pairs directly with LatAm Checkout Go: order-level logistics and installment data make Latin American e-commerce friction measurable down to the state.',
+      b4_why: 'Complements LatAm Checkout Go by grounding regional payment and fulfillment friction in state-level order data.',
       b4_cta: 'Open map ↗', b4_case: 'RJ Case ↗',
-      sec_latam_title: 'Looking south, reading in Spanish',
-      sec_latam_lead: 'Economics models a market from afar. Mexico City, DELE prep, and a Peruvian Uber driver remind you that markets live in streets, language, and chifa.',
-      es_latam_kicker: 'FULL ESSAY · 全文直读', btn_read_essay: 'Read full essay →', btn_read_short: 'Read →',
-      l1_t: 'Mexico Fieldwork', l1_p: 'Solo travel and street-level observations in Mexico — seeing how everyday commerce, OXXO cash payments, and local trust diverge from slide-deck narratives.',
-      l2_t: 'DELE B2 in Progress', l2_p: 'Currently A2–B1 and pushing steadily toward DELE B2 — moving from textbook grammar to catching real accents, news, and conversations.',
+      sec_latam_title: 'Latin America & Spanish',
+      sec_latam_lead: 'Economics models markets from a distance; fieldwork in Mexico City, Spanish literature, and local conversations provide the ground truth.',
+      es_latam_kicker: 'ESSAY', btn_read_essay: 'Read Essay →', btn_read_short: 'Read →',
+      l1_t: 'Mexico Fieldwork', l1_p: 'Independent travel and field observations in Mexico, noting how everyday commerce, OXXO cash payments, and local trust diverge from desk research.',
+      l2_t: 'DELE B2 Preparation', l2_p: 'Currently at A2–B1 and preparing for DELE B2, progressing from classroom reading toward regional accents, news, and professional fluency.',
       l3_t: 'Spanish Literature', l3_p: '<em>Creación Literaria de España</em> — exploring contemporary voices from <em>la Generación del 27</em> onward, part of PKU’s Distinguished Foreign Language Talents Program.',
-      sec_fld_tag: 'FIELD NOTES', sec_fld_title: 'Trails, essays & reading',
-      sec_fld_lead: 'Why wait for a magazine masthead? Submissions go out, full essays live right here so you can read how I actually write today.',
-      es_hike_kicker: 'FULL ESSAY · 全文直读',
-      t1_p: 'Weekend loops, unfamiliar company, and learning a coastal city by its ridgelines during my exchange at UCSD.',
-      t2_p: 'Switchbacks, dry brush, and sweeping morning views over San Diego — the climb that kept pulling me back between classes.',
-      t3_t: 'Published Openly', t3_p: 'Magazine pitches continue in the background while finished drafts live right here as a living writing portfolio.',
-      led_head: 'CONTENTS · ESSAYS & READING LOG',
-      led_1: 'Why I prefer “hiking”, Arc’teryx’s fossils, PrimaLoft, La Jolla, and loving urbanization anyway.',
-      led_2: 'Cramming for the CDMX museum, dualidad, Spanish accents, and a Peruvian Uber driver’s chifa.',
-      led_3_t: 'Books in Progress', led_3: 'Behavioral economics, sociology, Chinese & Spanish fiction — plus Open Veins of Latin America glaring from the shelf.',
-      led_3_b: 'Occasional',
-      sec_int_tag: 'OFF THE CLOCK', sec_int_title: 'Things that keep me human',
-      sec_int_lead: 'Beyond regressions, pitch decks, and payment flows.',
-      i1_t: 'Breath of the Wild', i1_p: '100+ hours wandering Hyrule (旷野之息) — climbing every cliff I shouldn’t, ignoring the main quest for shrines, treating open worlds like fieldwork.',
-      i2_t: 'Guzheng', i2_p: 'Playing since childhood. Music as slow thinking and a quiet counterweight to spreadsheets.',
-      i3_t: 'Travel', i3_p: 'Most recently: Mexico and San Diego. Always looking for the version of a place that doesn’t appear on postcards.',
-      i4_t: 'Debate', i4_p: 'Captain, Guanghua Debate Society (3rd at “PKU Blade”). Taught me that most arguments hide unstated assumptions.',
-      sec_con_tag: 'CONTACT', sec_con_title: 'Say hello in EN / 中文 / ES',
-      sec_con_lead: 'Open to chats about economics research, product strategy, Latin American markets, essays, or a good trail.',
+      sec_fld_tag: 'ESSAYS', sec_fld_title: 'Essays & Field Notes',
+      sec_fld_lead: 'Long-form essays and reading notes, published directly in full.',
+      es_hike_kicker: 'ESSAY',
+      t1_p: 'Weekend trails and community hikes during the exchange term in San Diego.',
+      t2_p: 'Switchbacks and morning ridge views above San Diego — a frequent trail between classes.',
+      t3_t: 'Open Archive', t3_p: 'Completed essays are published directly here in full alongside ongoing magazine submissions.',
+      led_head: 'INDEX · ESSAYS & READING LOG',
+      led_1: 'Reflections on outdoor branding, Arc’teryx, PrimaLoft, La Jolla, and urban life.',
+      led_2: 'Notes from CDMX, dualidad, Spanish accents, and Peruvian chifa.',
+      led_3_t: 'Reading Log', led_3: 'Behavioral economics, sociology, contemporary Chinese & Spanish fiction, and Latin American history.',
+      led_3_b: 'Ongoing',
+      sec_int_tag: 'INTERESTS', sec_int_title: 'Interests',
+      sec_int_lead: 'Activities outside research, strategy, and product work.',
+      i1_t: 'Breath of the Wild', i1_p: '100+ hours exploring Hyrule — drawn to open-world discovery, shrine puzzles, and unscripted paths.',
+      i2_t: 'Guzheng', i2_p: 'Grade 10 certified. Practiced since childhood as a focused counterbalance to analytical work.',
+      i3_t: 'Travel', i3_p: 'Recent destinations include Mexico and San Diego, focusing on everyday local life beyond tourist highlights.',
+      i4_t: 'Debate', i4_p: 'Team captain, Guanghua Debate Society (3rd place, “PKU Blade”). Focus on argument structure and hidden assumptions.',
+      sec_con_tag: 'CONTACT', sec_con_title: 'Contact',
+      sec_con_lead: 'Open to conversations on economics research, product strategy, Latin American markets, and writing in English, Chinese, or Spanish.',
       con_loc: 'National School of Development, Peking University, Beijing',
-      cta_email: 'Send an email →', cta_cv_full: 'Download Master CV (PDF) ↗',
-      con_note: 'Email is the best way to reach me — no phone number listed publicly.',
+      cta_email: 'Send an Email →', cta_cv_full: 'Download Master CV (PDF) ↗',
+      con_note: 'Please reach out by email. Phone number is omitted on public pages.',
     },
     zh: {
-      nav_now: '此刻', nav_research: '研究', nav_building: '作品', nav_latam: '拉美',
-      nav_field: '随笔', nav_interests: '生活', nav_contact: '联系',
-      issue_tag: '第 04 期 · 2026年12月',
+      nav_now: '近况', nav_research: '研究', nav_building: '项目', nav_latam: '拉美',
+      nav_field: '随笔', nav_interests: '兴趣', nav_contact: '联系',
       issue_route: '北京 ⇄ 圣迭戈 ⇄ 墨西哥城',
-      hero_kicker: '✦ 个人小刊 · 研究、产品与田野随笔',
-      hero_motto: '<mark>回归</mark>打动我的，<mark>写下</mark>留下来的。',
-      hero_status: '刚从 UCSD 交换回来——在学西班牙语、盯着拉美市场、把想法做成能点的原型和工具，也继续追那些塞不进表格里的问题。',
-      cta_building: '点开看看作品 →', cta_essays: '直接读全文', cta_cv: '简历 (PDF) ↗',
-      sec_now_tag: '此刻', sec_now_title: '这学期钉在墙上的几件事',
-      sec_now_lead: '每学期随手更新一次的生活快照——不用等大改版，个人小站也可以一直保持呼吸感。',
-      fig_ucsd: 'Fallen Star · 2026 UCSD 交换',
-      now_1_t: '从 UCSD 回来', now_1_p: '刚结束圣迭戈的交换学期回到北京，正把课程、徒步笔记和旅途观察慢慢消化成长期项目。',
-      now_2_t: '西语与 DELE B2', now_2_p: '把西班牙语从课本推向真实生活——备考 DELE B2，同时搭自己每天都会打开的小工具。',
-      now_3_t: '盯着拉美市场', now_3_p: '持续跟踪墨西哥和巴西的跨境结账、OXXO / SPEI / Boleto 支付习惯与履约摩擦。',
-      now_4_t: '边写边做', now_4_p: '随笔照常投杂志，全文先发在这里；一边收尾经济学论文，一边把能交互的 demo 摆出来。',
-      now_foot: '更新于 2026 年 12 月 · 下学期再翻新。',
-      sec_res_tag: '研究', sec_res_title: '论文、模型与田野',
-      sec_res_lead: '看人和平台在不确定性下怎么对激励做出反应——高频数据、因果推断、博弈论和一手访谈。',
-      res_side: '点开任意卡片看详情。最近的主线横跨劳动供给、开放权重 AI 定价博弈、性别经济学和行为健康。',
-      fig_stage: '台上展示演讲 · 北京',
+      hero_kicker: '北京大学国家发展研究院 · 经济学 / 西班牙语',
+      hero_status: '北京大学国家发展研究院经济学本科生（西班牙语双学位），曾赴加州大学圣迭戈分校（UCSD）交流。主要关注实证经济学研究、拉美市场、产品原型开发与非虚构写作。',
+      cta_building: '浏览项目 →', cta_essays: '阅读随笔', cta_cv: '简历 (PDF) ↗',
+      sec_now_tag: '近况', sec_now_title: '近期方向',
+      sec_now_lead: '围绕研究、语言、市场与写作的阶段性重点。',
+      fig_ucsd: 'Fallen Star · 加州大学圣迭戈分校',
+      now_1_t: 'UCSD 交流', now_1_p: '于加州大学圣迭戈分校完成交流学习，并将课程研究、跨文化观察与田野笔记转化为持续推进的项目。',
+      now_2_t: '西语与 DELE B2', now_2_p: '备考 DELE B2，持续进行西语文学阅读，并维护面向中文用户的场景化西语学习工具。',
+      now_3_t: '拉美市场研究', now_3_p: '关注墨西哥与巴西的跨境支付、OXXO / SPEI / Boleto 使用习惯以及电商履约摩擦。',
+      now_4_t: '研究与写作', now_4_p: '推进实证论文与产品原型开发，并在本站直接开放随笔全文阅读。',
+      now_foot: '内容随项目进展不定期更新。',
+      sec_res_tag: '研究', sec_res_title: '学术研究',
+      sec_res_lead: '结合高频数据、因果推断、博弈论与质性访谈，研究不确定性下的个体与平台决策。',
+      res_side: '点击任意卡片展开详情。研究主题涵盖劳动供给、开放权重 AI 定价博弈、性别经济学与行为健康。',
+      fig_stage: '现场展示 · 北京',
       r1_tag: '已定稿', r1_sub: 'Working Paper · 张丹丹教授指导', r1_title: 'Do Delivery Riders Slow Down on Polluted Days?',
-      r1_body: '用 Stata 清洗约 10 万笔外卖订单，以逆温作为 PM2.5 工具变量（IV），发现污染天接单至送达时长反而缩短。通过固定效应稳健性检验拆分“单笔配送效率”与“总体劳动供给”，厘清运力指标统计边界（2 人合作）。<strong>工作论文已定稿。</strong>',
+      r1_body: '使用 Stata 清洗约 10 万笔外卖订单，以逆温作为 PM2.5 工具变量（IV），发现污染天接单至送达时长有所缩短。通过固定效应稳健性检验区分“单笔配送效率”与“总体劳动供给”，明确运力指标的统计边界（2 人合作）。<strong>工作论文已定稿。</strong>',
       r2_tag: '全国二等奖', r2_sub: '清华经管 × 国联民生大赛 · 北大第35届挑战杯「AI+」', r2_title: '开放权重如何改变 Token 价值回流？',
-      r2_body: '构建经 SymPy 校验的三阶段 SPNE 博弈，结合 OpenRouter Pulse（50 型号、3,304 窗口）、HF40、智谱/MiniMax/Kimi 披露与 COSPA（336 题）及 N=30 多智能体沙盘。中国组占 72.3% 用量但标价费用仅 47.6%；智谱 API 毛利仅占研发 9.5%；协同治理（S4）可将回收率提至 23.0%、双备选覆盖翻倍至 52.1%。<a href="projects/token-sandbox.html" target="_blank" rel="noopener">打开沙盘 ↗</a> · <a href="projects/token-value-return-paper.docx" download>下载论文 (.docx) ↓</a>',
-      r3_tag: '新增 · Fall 2026', r3_sub: 'Esfahani 性别经济学课程 · UCSD', r3_title: '性别经济学期末论文',
-      r3_body: 'UCSD Esfahani 教授性别经济学课程期末论文，延续原有劳动供给研究主线——考察性别如何与激励、约束和日常选择交织。',
+      r2_body: '构建经 SymPy 校验的三阶段 SPNE 博弈，结合 OpenRouter Pulse（50 型号、3,304 窗口）、HF40、智谱/MiniMax/Kimi 财报披露与 COSPA（336 题）及 N=30 多智能体沙盘。中国组贡献 72.3% 用量但标价费用占比为 47.6%；智谱 API 毛利覆盖集团研发费用的 9.5%；协同治理（S4）可将回收率提升至 23.0%、双备选覆盖率提升至 52.1%。<a href="projects/token-sandbox.html" target="_blank" rel="noopener">打开沙盘 ↗</a> · <a href="projects/token-value-return-paper.docx" download>下载论文 (.docx) ↓</a>',
+      r3_tag: '新增', r3_sub: 'Esfahani 教授性别经济学课程 · UCSD', r3_title: '性别经济学期末论文',
+      r3_body: 'UCSD Esfahani 教授性别经济学课程期末论文，延续原有劳动供给研究主线，探讨性别与激励机制、现实约束及日常决策的关系。',
       r4_tag: '已完成', r4_sub: '混合研究方法 · 2025.10 – 2026.03', r4_title: '预防性健康消费的行为经济学研究',
-      r4_body: '结合定量问卷与定性访谈，检验保健品、体检与健康消费究竟是理性投资还是焦虑驱动。已提交校内竞赛，准备投稿期刊。',
+      r4_body: '结合定量问卷与定性访谈，检验保健品、体检及健康消费究竟体现理性投资还是焦虑驱动。已提交校内竞赛，拟投稿学术期刊。',
       r5_tag: '已完成', r5_sub: '北大离退休教师 · 混合研究', r5_title: '高校退休教师的数字老龄化与主观福祉',
-      r5_body: '基于老龄化与社会支持框架设计问卷和半结构访谈，识别技术采纳的决定因素及其与生活满意度的关系。论文已完成。',
-      sec_bld_tag: '作品', sec_bld_title: '做出来就能点着玩的东西',
-      sec_bld_lead: '不放半成品和凑数项——四个能直接打开交互的真实产品、地图和仿真沙盘。',
-      k_what: '我做了什么', k_why: '为什么做', btn_preview: '页内预览',
-      b1_badge: '在线原型', b1_sub: '新卖家在 Mercado Libre 墨西哥站的结账支付助手',
-      b1_what: '基于 Worldpay / Mercado Pago 费率估算只接信用卡 68% 的覆盖缺口，给出 OXXO / SPEI 支付组合建议，并附 4 品类费率试算、3 组西语失败兜底模板与 6 步 OXXO 指引。',
-      b1_why: '只看市场报告永远隔着一层纸。真把结账助手搭出来，拉美支付摩擦立刻变得具体，同时把“覆盖缺口”和“实际流失率”严格区分开。',
-      b1_cta: '打开在线应用 ↗',
+      r5_body: '基于老龄化与社会支持框架设计问卷和半结构访谈，识别技术采纳的决定因素及其与生活满意度的关联。论文已完成。',
+      sec_bld_tag: '项目', sec_bld_title: '项目与作品',
+      sec_bld_lead: '四个可在线体验或本地运行的产品原型、数据分析地图与博弈仿真工具。',
+      k_what: '项目概览', k_why: '设计动机', btn_preview: '页内预览',
+      b1_badge: '在线应用', b1_sub: '新卖家在 Mercado Libre 墨西哥站的结账支付助手',
+      b1_what: '基于 Worldpay 与 Mercado Pago 费率估算纯信用卡支付 68% 的覆盖缺口，给出 OXXO / SPEI 支付组合建议，内置 4 类目费率试算、3 组西语失败兜底模板与 6 步 OXXO 操作指引。',
+      b1_why: '通过构建可交互的结账配置助手，将拉美市场研究中的支付摩擦具象化，并明确区分“支付方式覆盖缺口”与“实际结账流失率”。',
+      b1_cta: '访问在线应用 ↗',
       b2_badge: '在线工具', b2_sub: 'Español Vivo — 从真实场景开口说西班牙语（面向中文用户）',
-      b2_what: '12 个场景、72+ 组真实对话（v1.5），接入 Web Speech API 与 LibreTranslate API，搭配打字练速工具 Práctica de Escritura。获 26 GitHub Stars、5,000+ 浏览与 150+ 点赞。',
-      b2_why: '通用背词软件和真实说话太脱节了。备考 DELE B2 的时候干脆自己做一个轻巧、贴合场景、每天真愿意打开的工具。',
-      b2_cta: '打开 Español Vivo ↗',
+      b2_what: '涵盖 12 个生活场景、72+ 组对话（v1.5），集成 Web Speech API 与 LibreTranslate API，并配套打字练习工具 Práctica de Escritura。项目已获 26 GitHub Stars、5,000+ 浏览与 150+ 点赞。',
+      b2_why: '弥补传统背词软件与真实口语表达之间的脱节，以场景化对话支持日常口语练习与 DELE 备考。',
+      b2_cta: '访问 Español Vivo ↗',
       b3_badge: '离线沙盘', b3_title: '开放生态多智能体博弈沙盘',
-      b3_sub: '原厂 vs 第三方定价博弈 · Python 仿真预导出可视化',
-      b3_what: '参数校准自 OpenRouter Pulse（3,304 窗口）、千问 27B、智谱 2026H1（9.5%）与 COSPA（336 题）。支持实时切换 S1–S4 情景、分层开放度 (a_B, a_V)、补贴模式、迁移成本 τ 与渠道分成。',
-      b3_why: 'Token 流量繁荣不会自动变成原厂利润。为北大第 35 届挑战杯「AI+」制作，让人点两下就能验证 Open-Core 分层与补贴核销机制。',
+      b3_sub: '原厂与第三方定价博弈 · Python 仿真预导出可视化',
+      b3_what: '参数校准自 OpenRouter Pulse（3,304 窗口）、千问 27B、智谱 2026H1（9.5%）与 COSPA（336 题）。支持实时切换 S1–S4 情景、分层开放度 (a_B, a_V)、补贴规则、迁移成本 τ 与渠道分成。',
+      b3_why: '配套北大第 35 届挑战杯「AI+」研究论文，便于直观检验 Open-Core 分层策略与补贴核销机制对各方的均衡影响。',
       b3_cta: '打开沙盘 ↗', b3_paper: '下载论文 (.docx) ↓',
       b4_badge: '交互地图', b4_sub: '99,441 笔真实 Olist 订单 · 巴西 27 州 · 2018 里约差评归因案例',
-      b4_what: '由 7 份 SQLite SQL 脚本驱动的三语（中文/ES/EN）SVG 交互地图，联动品类、Boleto 现金票据占比、信用卡分期、州际流向及里约 2018.02–03 差评飙升复盘（10.4% → 36.2%，晚 >3 天占 71.6%）。',
-      b4_why: '正好接上拉美结账通：真实订单级的履约和分期数据，让拉美市场摩擦精确到每个州。',
+      b4_what: '基于 7 份 SQLite SQL 脚本构建的三语（中文/ES/EN）SVG 交互地图，支持浏览品类偏好、Boleto 现金票据占比、信用卡分期、州际流向及里约 2018 年 2–3 月差评率飙升复盘（10.4% → 36.2%，延迟超 3 天占比 71.6%）。',
+      b4_why: '与拉美结账通互补，借助真实订单级履约与分期数据，将拉美电商摩擦量化至州级维度。',
       b4_cta: '打开地图 ↗', b4_case: '里约案例 ↗',
-      sec_latam_title: '看向南方，也用西语阅读',
-      sec_latam_lead: '经济学教人从远处建模，墨西哥城、DELE 备考和秘鲁 Uber 司机提醒你：市场长在街道、口音和 chifa 里。',
-      es_latam_kicker: 'FULL ESSAY · 全文直读', btn_read_essay: '阅读全文 →', btn_read_short: '阅读 →',
-      l1_t: '墨西哥实地', l1_p: '独行墨西哥的街头观察——看日常交易、OXXO 现金支付和本地信任机制怎么与 PPT 里的叙事长得不一样。',
-      l2_t: 'DELE B2 备考中', l2_p: '目前 A2–B1，稳步向 DELE B2 推进——从课本语法迈向听懂真实口音、看新闻和自由对话。',
-      l3_t: '西语阅读与文学', l3_p: '北大卓越外语人才计划在读——<em>Creación Literaria de España</em>，从 <em>la Generación del 27</em> 一路读到当代西语写作。',
-      sec_fld_tag: '随笔', sec_fld_title: '徒步、随笔与书单',
-      sec_fld_lead: '不用等杂志排版——投稿照常投，写完的全文直接摆在这里，点开就能读。',
-      es_hike_kicker: 'FULL ESSAY · 全文直读',
-      t1_p: 'UCSD 交换期间的周末路线、新朋友，以及用山脊线记住圣迭戈的方式。',
-      t2_p: '之字坡、干灌木和晨光里摊开的圣迭戈——在赶课和 reading 之间总想回去的那座山。',
-      t3_t: '直接放全文', t3_p: '投稿继续投，定稿先公开放在这里——个人网站就是最直接、最有生命力的作品集。',
+      sec_latam_title: '拉美与西班牙语',
+      sec_latam_lead: '经济学模型提供宏观框架，而墨西哥城实地观察、西语阅读与日常交流呈现真实的本地市场脉络。',
+      es_latam_kicker: 'ESSAY', btn_read_essay: '阅读全文 →', btn_read_short: '阅读 →',
+      l1_t: '墨西哥实地观察', l1_p: '独行墨西哥的街头记录，关注日常商业、OXXO 现金支付与本地信任机制与案头研究的差异。',
+      l2_t: 'DELE B2 备考', l2_p: '目前处于 A2–B1 阶段，正推进 DELE B2 备考，逐步拓展至新闻阅读、地区口音辨识与日常表达。',
+      l3_t: '西语文学阅读', l3_p: '北大卓越外语人才计划课程——<em>Creación Literaria de España</em>，从 <em>la Generación del 27</em> 延伸至当代西语写作。',
+      sec_fld_tag: '随笔', sec_fld_title: '随笔与阅读',
+      sec_fld_lead: '已完成的作品与阅读记录，在此直接开放全文阅读。',
+      es_hike_kicker: 'ESSAY',
+      t1_p: '圣迭戈交流期间参与的周末徒步活动与路线记录。',
+      t2_p: '课余多次攀登的圣迭戈山道，兼具开阔视野与城市观察视角。',
+      t3_t: '全文存档', t3_p: '在对外投稿的同时，定稿作品均在本站保留完整阅读版本。',
       led_head: '目录 · 随笔与阅读日志',
-      led_1: '为什么更爱说 hiking、始祖鸟词源、PrimaLoft、La Jolla 以及城市化赞歌。',
-      led_2: '临阵补课人类学博物馆、dualidad、西语口音与秘鲁司机的 chifa。',
-      led_3_t: '在读 / 书单', led_3: '行为经济学、社会学、中文与西语当代小说，还有一直愧疚没翻开的《拉丁美洲：被割开的咽喉》。',
-      led_3_b: '不定期更新',
-      sec_int_tag: '生活', sec_int_title: '让我像个真人的东西',
-      sec_int_lead: '回归表格、行业 deck 和支付流程之外。',
-      i1_t: '旷野之息', i1_p: '在海拉鲁逛了 100+ 小时——攀不该攀的悬崖、放着主线不管先找神庙，把开放世界当田野跑。',
-      i2_t: '古筝', i2_p: '从小练到十级。把音乐当成慢思考，也用来对冲每天盯表格的节奏。',
-      i3_t: '旅行', i3_p: '最近去的是墨西哥和圣迭戈。总想找到明信片之外的那个版本。',
-      i4_t: '辩论', i4_p: '光华辩论队队长（北大之锋季军）。教会我大多数争论的底层其实都是隐藏前提。',
-      sec_con_tag: '联系', sec_con_title: '欢迎用 中 / EN / ES 打招呼',
-      sec_con_lead: '聊经济学研究、产品战略、拉美市场、随笔，或者一条好走的 trail，随时来信。',
+      led_1: '关于户外品牌符号、Arc’teryx 词源、PrimaLoft、La Jolla 与城市化的观察。',
+      led_2: '人类学博物馆行前记录、dualidad 概念、西语口音与秘鲁融合料理 chifa。',
+      led_3_t: '阅读记录', led_3: '涵盖行为经济学、社会学、中文及西语当代文学与拉美历史。',
+      led_3_b: '持续更新',
+      sec_int_tag: '兴趣', sec_int_title: '兴趣与日常',
+      sec_int_lead: '学术研究、战略分析与项目开发之外的长期爱好。',
+      i1_t: '旷野之息', i1_p: '累计游玩 100 余小时，偏好自由探索开放世界地图、神庙解谜与支线发现。',
+      i2_t: '古筝', i2_p: '十级认证，自幼习琴，作为量化与文字工作之外的长期音乐练习。',
+      i3_t: '旅行', i3_p: '近期到访墨西哥与圣迭戈，注重观察景点之外的日常生活与城市肌理。',
+      i4_t: '辩论', i4_p: '曾任光华辩论队队长（北大之锋季军），训练了对论证结构与隐含前提的敏锐度。',
+      sec_con_tag: '联系', sec_con_title: '联系方式',
+      sec_con_lead: '欢迎就经济学研究、产品战略、拉美市场或写作交流，支持中文、英文与西班牙语。',
       con_loc: '北京大学国家发展研究院 · 北京',
-      cta_email: '发邮件 →', cta_cv_full: '下载最全主简历 (PDF) ↗',
-      con_note: '邮箱联系最方便——公开页面不放手机号。',
+      cta_email: '发送邮件 →', cta_cv_full: '下载主简历 (PDF) ↗',
+      con_note: '请通过邮件联系，公开页面不展示个人电话号码。',
     }
   };
 
