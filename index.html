@@ -406,8 +406,8 @@
   }
   .stamp-badge {
     position: absolute;
-    bottom: -14px;
-    left: -18px;
+    top: -22px;
+    right: -18px;
     background: var(--vermilion);
     color: #fff;
     border: 2px solid var(--ink);
@@ -423,8 +423,9 @@
     font-weight: 700;
     line-height: 1.15;
     text-align: center;
-    transform: rotate(-12deg);
+    transform: rotate(10deg);
     box-shadow: 2px 2px 0 var(--ink);
+    z-index: 3;
   }
 
   /* ── MARQUEE STRIP ── */
@@ -1306,7 +1307,7 @@
     .reader-scroll { padding: 22px 18px 30px; }
     .reader-prose p { font-size: 15px; line-height: 1.9; text-align: left; }
     .spread-body { padding: 22px 18px; }
-    .stamp-badge { left: auto; right: -10px; bottom: -14px; }
+    .stamp-badge { top: -18px; right: -12px; }
     .chip { flex-wrap: wrap; }
   }
 </style>
